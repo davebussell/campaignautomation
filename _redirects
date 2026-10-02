@@ -1,51 +1,20 @@
+# ─────────────────────────────────────────────────────────────────────
+# SITE CONSOLIDATED (Oct 2026): campaignautomation.ai moved in full to
+# https://clickshift.ca/campaignautomation/ — every path 301s 1:1.
+# The forced splat below supersedes everything that follows; the old
+# rules are kept only as history (the same legacy paths are covered by
+# the splat → the new site, whose own structure matches).
+# ─────────────────────────────────────────────────────────────────────
+/* https://clickshift.ca/campaignautomation/:splat 301!
+
+# ── Historical rules (shadowed by the splat above) ──
 # Build sources are part of the repo but not the public site
 /_build/*    /404.html    404!
 
 # Sprints repositioned as the Automations library (301)
-/solutions/sprints/content-brief      /automations/content-brief  301
-/solutions/sprints/content-brief/     /automations/content-brief  301
-/solutions/sprints/campaign-launch      /automations/campaign-launch-kit  301
-/solutions/sprints/campaign-launch/     /automations/campaign-launch-kit  301
-/solutions/sprints/ppc-intelligence      /automations/ppc-intelligence  301
-/solutions/sprints/ppc-intelligence/     /automations/ppc-intelligence  301
-/solutions/sprints/seo-ppc      /automations/seo-ppc-opportunity  301
-/solutions/sprints/seo-ppc/     /automations/seo-ppc-opportunity  301
-/solutions/sprints/event-followup      /automations/event-followup  301
-/solutions/sprints/event-followup/     /automations/event-followup  301
-/solutions/sprints/lead-reactivation      /automations/lead-reactivation  301
-/solutions/sprints/lead-reactivation/     /automations/lead-reactivation  301
 /solutions/sprints/*        /automations  301
 /solutions/automation-sprints        /automations  301
 /solutions/automation-sprints/*      /automations  301
 
 # Builder persona pages retired — roles model (301)
-/builders/priya-raghunathan      /builders  301
-/builders/priya-raghunathan/     /builders  301
-/builders/tomas-rivera      /builders  301
-/builders/tomas-rivera/     /builders  301
-/builders/aisha-okonkwo      /builders  301
-/builders/aisha-okonkwo/     /builders  301
-/builders/sofia-mendes      /builders  301
-/builders/sofia-mendes/     /builders  301
-/builders/hassan-mahmoud      /builders  301
-/builders/hassan-mahmoud/     /builders  301
-/builders/marcus-adeyemi      /builders  301
-/builders/marcus-adeyemi/     /builders  301
-/builders/kwame-mensah      /builders  301
-/builders/kwame-mensah/     /builders  301
-/builders/mei-ling-chen      /builders  301
-/builders/mei-ling-chen/     /builders  301
-/builders/omar-haddad      /builders  301
-/builders/omar-haddad/     /builders  301
-/builders/diego-fuentes      /builders  301
-/builders/diego-fuentes/     /builders  301
-/builders/elena-petrova      /builders  301
-/builders/elena-petrova/     /builders  301
-/builders/yuki-tanaka      /builders  301
-/builders/yuki-tanaka/     /builders  301
-/builders/rahul-verma      /builders  301
-/builders/rahul-verma/     /builders  301
-/builders/fatima-al-rashid      /builders  301
-/builders/fatima-al-rashid/     /builders  301
-/builders/grace-nguyen      /builders  301
-/builders/grace-nguyen/     /builders  301
+/builders/*      /builders  301

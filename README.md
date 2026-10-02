@@ -1,12 +1,12 @@
-# campaignautomation.ai
+# campaignautomation.ai → moved
 
-Source for **[campaignautomation.ai](https://campaignautomation.ai)** — AI that cuts wasted ad spend on the stack you already run, inside guardrails your team controls. Built by the [ClickShift](https://clickshift.ca) team, in paid media since 2015.
+This site has been consolidated into **[clickshift.ca/campaignautomation](https://clickshift.ca/campaignautomation/)**.
 
-**Looking for the site itself?** → **https://campaignautomation.ai**
+Every URL on campaignautomation.ai now 301-redirects 1:1 to the same path under
+`clickshift.ca/campaignautomation/` (see `_redirects`). The full site — the free
+training path, in-browser PPC tools, 15 build guides, 120+ articles, and the
+services pages — lives on at its new home, maintained in the
+[clickshift-site](https://github.com/davebussell/clickshift-site) repo.
 
-- Free training path: https://campaignautomation.ai/learn
-- Free in-browser tools (PPC Waste Finder, ROI calculator, guardrail generator): https://campaignautomation.ai/tools
-- 15 build guides: https://campaignautomation.ai/automations
-- Services: https://campaignautomation.ai/solutions/automated-campaign-optimization
-
-Static HTML/CSS/JS, no build step, deployed on Netlify. Generators and content sources live in `_build/` (blocked from the public site via `_redirects`).
+This repo remains only to serve the redirects and as the content archive
+(generators and sources in `_build/`).
