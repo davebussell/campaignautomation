@@ -569,9 +569,10 @@ const FUNNEL = {
          no score  → "Get your free score →"  (Readiness Score — the free hook)
          has score → the funnel stage's next action (FUNNEL.cta drives label+href,
                      so post-score visitors advance: prep → sprints → proposals) */
-  const navCta = hasScore
-    ? { href: ctaCfg.href, text: ctaCfg.label }
-    : { href: '/tools/readiness-score', text: 'Get your free score →' };
+  /* One persistent front door site-wide (Oct 2026 growth plan): the header
+     button is always "Book your Audit" — funnel personalization now applies
+     only to in-page CTAs, never the header. */
+  const navCta = { href: '/solutions/campaign-audit#request', text: 'Book your Audit →' };
 
   document.querySelectorAll('a.nav-cta, a.nav-cta-yellow').forEach(el => {
     el.href = navCta.href;
@@ -583,7 +584,7 @@ const FUNNEL = {
   document.querySelectorAll('a.nav-cta-audit').forEach(el => el.remove());
 
   /* 2 — Mobile CTA mirrors desktop (single button) */
-  const mobileCtaText = hasScore ? ctaCfg.label : 'Get your free Readiness Score →';
+  const mobileCtaText = 'Book your Audit →';
   document.querySelectorAll('a.mobile-cta').forEach(el => {
     if (el.classList.contains('mobile-cta-audit')) return; // legacy injected — removed below
     el.href = navCta.href;
