@@ -183,8 +183,8 @@ function head(o) {
 ${GTMHEAD}
 <title>${o.title}</title>
 <meta name="description" content="${escAttr(o.desc)}">
-<link rel="canonical" href="https://campaignautomation.ai${o.canonical}">
-<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.ai${o.canonical}">
+<link rel="canonical" href="https://campaignautomation.co${o.canonical}">
+<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co${o.canonical}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -243,8 +243,8 @@ function roleCard(r) {
 const specOpts = ROLES.map(r => '<option value="' + r.specialty.replace(/&amp;/g, '&') + '">' + r.title + '</option>').join('') + '<option value="Other">Something else — general application</option>';
 
 const dirLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': [
-  { '@type': 'CollectionPage', name: 'Builders — Campaign Automation AI', description: 'The Campaign Automation builder network: our founding builder plus the open roles we are hiring next.', url: 'https://campaignautomation.ai/builders', isPartOf: { '@type': 'WebSite', name: 'Campaign Automation AI', url: 'https://campaignautomation.ai' } },
-  { '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.ai/' }, { '@type': 'ListItem', position: 2, name: 'Builders', item: 'https://campaignautomation.ai/builders' } ] }
+  { '@type': 'CollectionPage', name: 'Builders — Campaign Automation AI', description: 'The Campaign Automation builder network: our founding builder plus the open roles we are hiring next.', url: 'https://campaignautomation.co/builders', isPartOf: { '@type': 'WebSite', name: 'Campaign Automation AI', url: 'https://campaignautomation.co' } },
+  { '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.co/' }, { '@type': 'ListItem', position: 2, name: 'Builders', item: 'https://campaignautomation.co/builders' } ] }
 ] });
 
 const PAGE = head({
@@ -362,8 +362,8 @@ function founderDetail(d) {
   const focus = d.focus.map(f => '<span class="bld-tag sig">' + esc(f) + '</span>').join('');
   const desc = 'Dave Bussell is the founder and founding builder of Campaign Automation AI, bringing growth, RevOps, and performance-marketing leadership to governed, guardrail-first AI automation.';
   const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': [
-    { '@type': 'ProfilePage', url: 'https://campaignautomation.ai/builders/dave-bussell', mainEntity: { '@type': 'Person', name: 'Dave Bussell', jobTitle: 'Founder', worksFor: { '@type': 'Organization', name: 'Campaign Automation AI', url: 'https://campaignautomation.ai' }, sameAs: ['https://www.linkedin.com/in/davebussell/'] } },
-    { '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.ai/' }, { '@type': 'ListItem', position: 2, name: 'Builders', item: 'https://campaignautomation.ai/builders' }, { '@type': 'ListItem', position: 3, name: 'Dave Bussell', item: 'https://campaignautomation.ai/builders/dave-bussell' } ] }
+    { '@type': 'ProfilePage', url: 'https://campaignautomation.co/builders/dave-bussell', mainEntity: { '@type': 'Person', name: 'Dave Bussell', jobTitle: 'Founder', worksFor: { '@type': 'Organization', name: 'Campaign Automation AI', url: 'https://campaignautomation.co' }, sameAs: ['https://www.linkedin.com/in/davebussell/'] } },
+    { '@type': 'BreadcrumbList', itemListElement: [ { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.co/' }, { '@type': 'ListItem', position: 2, name: 'Builders', item: 'https://campaignautomation.co/builders' }, { '@type': 'ListItem', position: 3, name: 'Dave Bussell', item: 'https://campaignautomation.co/builders/dave-bussell' } ] }
   ] });
   return head({ title: 'Dave Bussell &mdash; Founder &amp; Founding Builder | Campaign Automation AI', desc, canonical: '/builders/dave-bussell', style: DETAIL_CSS, jsonld: ld }) + `
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/builders">Builders</a><span aria-hidden="true">/</span><span class="current">Dave Bussell</span></nav>

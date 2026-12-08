@@ -191,9 +191,9 @@ function head(o) {
 ${GTMHEAD}
 <title>${o.title}</title>
 <meta name="description" content="${escAttr(o.desc)}">
-<link rel="canonical" href="https://campaignautomation.ai${o.path}">
+<link rel="canonical" href="https://campaignautomation.co${o.path}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://campaignautomation.ai${o.path}">
+<meta property="og:url" content="https://campaignautomation.co${o.path}">
 <meta property="og:title" content="${escAttr(o.ogTitle||o.title.replace(/ | Campaign Automation AI| | CA.AI/g,""))}">
 <meta property="og:description" content="${escAttr(o.desc)}">
 <meta property="og:image" content="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;q=70&amp;auto=format">
@@ -203,7 +203,7 @@ ${GTMHEAD}
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;q=70&amp;auto=format">
 <meta name="twitter:title" content="${escAttr(o.ogTitle||o.title.replace(/ | Campaign Automation AI| | CA.AI/g,""))}">
 <meta name="twitter:description" content="${escAttr(o.desc)}">
-<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.ai${o.path}">
+<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co${o.path}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -230,7 +230,7 @@ ${FOOTER}
 <script src="/js/main.js"></script>`;
 
 const crumb = items => '<nav class="breadcrumb" aria-label="Breadcrumb">' + items.map((it, i) => it[1] ? '<a href="' + it[1] + '">' + it[0] + '</a>' : '<span class="current">' + it[0] + '</span>').join('<span aria-hidden="true">/</span>') + '</nav>';
-const ld = (name, desc, url, extra) => JSON.stringify({ '@context': 'https://schema.org', '@graph': [Object.assign({ '@type': 'WebPage', name, description: desc, url: 'https://campaignautomation.ai' + url, isPartOf: { '@type': 'WebSite', name: 'Campaign Automation AI', url: 'https://campaignautomation.ai' } }, extra || {}), { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.ai/' }, { '@type': 'ListItem', position: 2, name: 'Automations', item: 'https://campaignautomation.ai/automations' }, { '@type': 'ListItem', position: 3, name, item: 'https://campaignautomation.ai' + url }].slice(0, url === '/automations' ? 2 : 3) }] });
+const ld = (name, desc, url, extra) => JSON.stringify({ '@context': 'https://schema.org', '@graph': [Object.assign({ '@type': 'WebPage', name, description: desc, url: 'https://campaignautomation.co' + url, isPartOf: { '@type': 'WebSite', name: 'Campaign Automation AI', url: 'https://campaignautomation.co' } }, extra || {}), { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.co/' }, { '@type': 'ListItem', position: 2, name: 'Automations', item: 'https://campaignautomation.co/automations' }, { '@type': 'ListItem', position: 3, name, item: 'https://campaignautomation.co' + url }].slice(0, url === '/automations' ? 2 : 3) }] });
 
 /* ── 3) GUIDE PAGES ── */
 const steps = arr => '<ol class="au-steps">' + arr.map(s => '<li><h3>' + esc(s.title) + '</h3><p>' + esc(s.body) + '</p></li>').join('') + '</ol>';
@@ -278,7 +278,7 @@ for (const g of GUIDES) {
     <p class="section-label"><span class="label-signal">Before you start</span></p>
     <h2 class="display" style="margin-bottom:8px">Prerequisites.</h2>
     ${kwRows(g.prereqs)}
-    <div class="au-setup-box">New to the stack? Set up your environment first — data access, workspace, integration platforms, and the agent layer are covered once in <a href="/automations/setup">Environments &amp; tooling</a>.${AUDITDEMAND_SLUGS.has(g.slug) ? ' Not sure where the waste is yet? An automated <a href="https://auditdemand.com/?utm_source=campaignautomation.ai&amp;utm_medium=referral&amp;utm_campaign=build-guide" target="_blank" rel="noopener">AuditDemand audit&nbsp;&#8599;</a> quantifies it before you build.' : ''}</div>
+    <div class="au-setup-box">New to the stack? Set up your environment first — data access, workspace, integration platforms, and the agent layer are covered once in <a href="/automations/setup">Environments &amp; tooling</a>.${AUDITDEMAND_SLUGS.has(g.slug) ? ' Not sure where the waste is yet? An automated <a href="https://auditdemand.com/?utm_source=campaignautomation.co&amp;utm_medium=referral&amp;utm_campaign=build-guide" target="_blank" rel="noopener">AuditDemand audit&nbsp;&#8599;</a> quantifies it before you build.' : ''}</div>
   </section>
 
   <section class="section bone reveal">
@@ -319,7 +319,7 @@ for (const g of GUIDES) {
         <label class="au-gate-consent"><input type="checkbox" name="marketing-consent" value="yes" required>Email me when new build guides and practical automation content ship. Unsubscribe anytime, one click.</label>
         <div class="au-gate-captcha" data-netlify-recaptcha="true"></div>
         <button type="submit" class="btn-primary">Keep me posted &rarr;</button>
-        <p class="au-gate-fine">We only email when there's something worth building — every email has a one-click unsubscribe, and you can withdraw consent anytime. Consent requested by Campaign Automation AI, Caledon, Ontario &middot; <a href="mailto:hello@campaignautomation.ai">hello@campaignautomation.ai</a>.</p>
+        <p class="au-gate-fine">We only email when there's something worth building — every email has a one-click unsubscribe, and you can withdraw consent anytime. Consent requested by Campaign Automation AI, Caledon, Ontario &middot; <a href="mailto:hello@campaignautomation.co">hello@campaignautomation.co</a>.</p>
       </form>
     </div>
   </section>
@@ -518,7 +518,7 @@ ${secs}
   let added = 0;
   const urls = ['/automations', '/automations/setup'].concat(GUIDES.map(g => '/automations/' + g.slug));
   for (const u of urls) {
-    const loc = 'https://campaignautomation.ai' + u;
+    const loc = 'https://campaignautomation.co' + u;
     if (!sm.includes('<loc>' + loc + '</loc>')) { sm = sm.replace('</urlset>', '  <url>\n    <loc>' + loc + '</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>'); added++; }
   }
   fs.writeFileSync(smPath, sm, 'utf8');

@@ -1,5 +1,5 @@
 // Rebuilds /resources/glossary as the full searchable, category-filtered glossary
-// (site chrome + the Sharpen corpus + campaignautomation.ai business terms).
+// (site chrome + the Sharpen corpus + campaignautomation.co business terms).
 // Every term gets an anchor id so articles can deep-link to it. Run: node build-glossary-full.js
 const fs = require('fs');
 const path = require('path');
@@ -26,9 +26,9 @@ const CATS = [
   ['gov','Governance & Trust'],
 ];
 
-// ---- business / product terms unique to campaignautomation.ai ----
+// ---- business / product terms unique to campaignautomation.co ----
 const CA = [
-  ["Guardrail-driven automation","ca","An AI automation approach where every agent action is constrained by explicit, auditable rules — what the agent can and cannot do is visible, editable, and logged. The core campaignautomation.ai model."],
+  ["Guardrail-driven automation","ca","An AI automation approach where every agent action is constrained by explicit, auditable rules — what the agent can and cannot do is visible, editable, and logged. The core campaignautomation.co model."],
   ["Trigger / action / impact (TAI)","ca","The accountability schema behind every automated action: the trigger (the condition that fired), the action (what the system did), and the impact (the measured, timestamped outcome). No action is logged without all three."],
   ["Agentic marketing","ca","Marketing run by AI agents that plan, execute, and adjust campaigns within defined constraints — agents that make decisions, not just follow scripts."],
   ["Campaign Automation Audit","ca","A human-led diagnostic, and the first sprint of every engagement, that reviews your accounts via read-only access to find PPC waste, SEO/PPC gaps, and automation opportunities, producing a 30-day plan."],
@@ -403,11 +403,11 @@ const NAV = src.slice(src.indexOf('<a href="#main-content"'), src.indexOf('<div 
 const FOOTER = src.slice(src.indexOf('<footer class="site-footer"'), src.indexOf('</footer>')+'</footer>'.length);
 
 const ld = {"@context":"https://schema.org","@graph":[
-  {"@type":"CollectionPage","name":"The Automation & AI Glossary","description":"Definitions for "+DATA.length+" automation and AI terms — bounded autonomy, agents, the GTM stack, paid media, attribution, deliverability, AI search, and governance.","url":"https://campaignautomation.ai/resources/glossary","isPartOf":{"@type":"WebSite","name":"Campaign Automation AI","url":"https://campaignautomation.ai"}},
+  {"@type":"CollectionPage","name":"The Automation & AI Glossary","description":"Definitions for "+DATA.length+" automation and AI terms — bounded autonomy, agents, the GTM stack, paid media, attribution, deliverability, AI search, and governance.","url":"https://campaignautomation.co/resources/glossary","isPartOf":{"@type":"WebSite","name":"Campaign Automation AI","url":"https://campaignautomation.co"}},
   {"@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://campaignautomation.ai/"},
-    {"@type":"ListItem","position":2,"name":"Resources","item":"https://campaignautomation.ai/resources"},
-    {"@type":"ListItem","position":3,"name":"Glossary","item":"https://campaignautomation.ai/resources/glossary"}
+    {"@type":"ListItem","position":1,"name":"Home","item":"https://campaignautomation.co/"},
+    {"@type":"ListItem","position":2,"name":"Resources","item":"https://campaignautomation.co/resources"},
+    {"@type":"ListItem","position":3,"name":"Glossary","item":"https://campaignautomation.co/resources/glossary"}
   ]}
 ]};
 
@@ -442,7 +442,7 @@ const page = `<!DOCTYPE html>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Automation &amp; AI Glossary — ${DATA.length} Terms Defined | Campaign Automation AI</title>
 <meta name="description" content="The terms an operator actually needs: ${DATA.length} definitions across bounded autonomy, agents, the GTM stack, paid media, attribution, deliverability, AI search, and governance. Filter and search.">
-<link rel="canonical" href="https://campaignautomation.ai/resources/glossary">
+<link rel="canonical" href="https://campaignautomation.co/resources/glossary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">

@@ -112,11 +112,11 @@ const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>
 const escA = s => esc(s).replace(/"/g,'&quot;');
 
 function page(p){
-  const url='https://campaignautomation.ai/who-we-help/'+p.slug;
+  const url='https://campaignautomation.co/who-we-help/'+p.slug;
   const ld={"@context":"https://schema.org","@graph":[
-    {"@type":"WebPage","name":p.title,"description":p.desc,"url":url,"isPartOf":{"@type":"WebSite","name":"Campaign Automation AI","url":"https://campaignautomation.ai"}},
+    {"@type":"WebPage","name":p.title,"description":p.desc,"url":url,"isPartOf":{"@type":"WebSite","name":"Campaign Automation AI","url":"https://campaignautomation.co"}},
     {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Home","item":"https://campaignautomation.ai/"},
+      {"@type":"ListItem","position":1,"name":"Home","item":"https://campaignautomation.co/"},
       {"@type":"ListItem","position":2,"name":p.crumb,"item":url}
     ]}
   ]};
@@ -233,7 +233,7 @@ console.log('Nav sweep: '+swept+' files updated');
 // 4) sitemap
 {
   const f=path.join(ROOT,'sitemap.xml'); let s=fs.readFileSync(f,'utf8'); let added=0;
-  for(const p of PAGES){const loc='https://campaignautomation.ai/who-we-help/'+p.slug+'/';
+  for(const p of PAGES){const loc='https://campaignautomation.co/who-we-help/'+p.slug+'/';
     if(!s.includes(loc)){s=s.replace('</urlset>',`  <url>\n    <loc>${loc}</loc>\n    <lastmod>2026-06-27</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n</urlset>`);added++;}}
   fs.writeFileSync(f,s,'utf8'); console.log('Sitemap: +'+added+' audience pages');
 }

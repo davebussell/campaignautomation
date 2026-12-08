@@ -3,31 +3,31 @@
 > AI that cuts wasted ad spend on the stack you already run — Google Ads, Meta, CRM and analytics — inside guardrails your team controls. Built by the ClickShift team (Caledon, Ontario; in paid media since 2015). Engagements start with a fixed-scope, read-only Audit, build one workflow as a 2–4 week sprint ($5k–$15k), and compound through a monthly Strategy Portal ($500–$2,500/mo). Every automated action is logged as trigger → action → impact, reversible, and owned by the client. The training library, tools and build guides below are free — no signup, no gate.
 
 ## Services
-- [Automated Campaign Optimization](https://campaignautomation.ai/solutions/automated-campaign-optimization): the flagship service — always-on, guardrailed optimization loops on the client's existing stack
-- [The Audit](https://campaignautomation.ai/solutions/campaign-audit): the front door — read-only diagnosis, PPC waste analysis, 30-day plan, 7 business days, credited against the first build sprint
-- [Pricing guide](https://campaignautomation.ai/resources/ai-automation-pricing): published pricing for audits, sprints and the portal
-- [Results](https://campaignautomation.ai/results): measured outcomes — averages against each account's own baseline
+- [Automated Campaign Optimization](https://campaignautomation.co/solutions/automated-campaign-optimization): the flagship service — always-on, guardrailed optimization loops on the client's existing stack
+- [The Audit](https://campaignautomation.co/solutions/campaign-audit): the front door — read-only diagnosis, PPC waste analysis, 30-day plan, 7 business days, credited against the first build sprint
+- [Pricing guide](https://campaignautomation.co/resources/ai-automation-pricing): published pricing for audits, sprints and the portal
+- [Results](https://campaignautomation.co/results): measured outcomes — averages against each account's own baseline
 
 ## Free tools (in-browser, no signup)
-- [PPC Waste Finder](https://campaignautomation.ai/tools/ppc-waste-finder): paste a search-terms report, get wasted spend and negative-keyword candidates; data never leaves the page
-- [Readiness Score](https://campaignautomation.ai/tools/readiness-score): 13 questions, a score out of 100, and a recommended first build
-- [ROI Calculator](https://campaignautomation.ai/tools/roi-calculator): live annual-value estimate from your own spend and hours
-- [Guardrail Config Generator](https://campaignautomation.ai/tools/guardrail-generator): eight inputs to a working guardrails.md
+- [PPC Waste Finder](https://campaignautomation.co/tools/ppc-waste-finder): paste a search-terms report, get wasted spend and negative-keyword candidates; data never leaves the page
+- [Readiness Score](https://campaignautomation.co/tools/readiness-score): 13 questions, a score out of 100, and a recommended first build
+- [ROI Calculator](https://campaignautomation.co/tools/roi-calculator): live annual-value estimate from your own spend and hours
+- [Guardrail Config Generator](https://campaignautomation.co/tools/guardrail-generator): eight inputs to a working guardrails.md
 
 ## Learn (free)
-- [Training path](https://campaignautomation.ai/learn): six stages from concepts to a governed automation running on your own stack
-- [Worked example](https://campaignautomation.ai/learn/worked-example): one real dataset taken end to end — export → analysis → guardrails → weekly loop
-- [Build guides](https://campaignautomation.ai/automations): 15 campaign automations, each with a manual path and an MCP path
-- [Templates](https://campaignautomation.ai/resources/templates): CLAUDE.md, AGENTS.md, guardrail configs and prompt packs
+- [Training path](https://campaignautomation.co/learn): six stages from concepts to a governed automation running on your own stack
+- [Worked example](https://campaignautomation.co/learn/worked-example): one real dataset taken end to end — export → analysis → guardrails → weekly loop
+- [Build guides](https://campaignautomation.co/automations): 15 campaign automations, each with a manual path and an MCP path
+- [Templates](https://campaignautomation.co/resources/templates): CLAUDE.md, AGENTS.md, guardrail configs and prompt packs
 
 ## Key explainers
-- [What is automated campaign optimization?](https://campaignautomation.ai/resources/what-is-automated-campaign-optimization)
-- [What is bounded autonomy?](https://campaignautomation.ai/resources/what-is-bounded-autonomy)
-- [How to choose an AI marketing automation agency](https://campaignautomation.ai/resources/ai-marketing-automation-agency)
-- [Marketing automation services: what you're buying](https://campaignautomation.ai/resources/marketing-automation-services)
-- [Trust & compliance](https://campaignautomation.ai/trust): guardrail architecture, data practices, regulation inventory
+- [What is automated campaign optimization?](https://campaignautomation.co/resources/what-is-automated-campaign-optimization)
+- [What is bounded autonomy?](https://campaignautomation.co/resources/what-is-bounded-autonomy)
+- [How to choose an AI marketing automation agency](https://campaignautomation.co/resources/ai-marketing-automation-agency)
+- [Marketing automation services: what you're buying](https://campaignautomation.co/resources/marketing-automation-services)
+- [Trust & compliance](https://campaignautomation.co/trust): guardrail architecture, data practices, regulation inventory
 
 ## Optional
-- [All 120+ articles](https://campaignautomation.ai/resources/articles)
-- [Glossary — 355 terms](https://campaignautomation.ai/resources/glossary)
-- [About](https://campaignautomation.ai/about): the ClickShift story, since 2015
+- [All 120+ articles](https://campaignautomation.co/resources/articles)
+- [Glossary — 355 terms](https://campaignautomation.co/resources/glossary)
+- [About](https://campaignautomation.co/about): the ClickShift story, since 2015

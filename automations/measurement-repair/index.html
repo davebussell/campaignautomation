@@ -14,9 +14,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Measurement Repair — Build Guide (Manual or MCP) | Campaign Automation AI</title>
 <meta name="description" content="Measurement Repair build guide: audit and rebuild GA4, Google Ads, and Meta conversion tracking — a manual spreadsheet path or a governed MCP agent path.">
-<link rel="canonical" href="https://campaignautomation.ai/automations/measurement-repair">
+<link rel="canonical" href="https://campaignautomation.co/automations/measurement-repair">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://campaignautomation.ai/automations/measurement-repair">
+<meta property="og:url" content="https://campaignautomation.co/automations/measurement-repair">
 <meta property="og:title" content="Measurement Repair — Build Guide (Manual or MCP)">
 <meta property="og:description" content="Measurement Repair build guide: audit and rebuild GA4, Google Ads, and Meta conversion tracking — a manual spreadsheet path or a governed MCP agent path.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;q=70&amp;auto=format">
@@ -26,7 +26,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;q=70&amp;auto=format">
 <meta name="twitter:title" content="Measurement Repair — Build Guide (Manual or MCP)">
 <meta name="twitter:description" content="Measurement Repair build guide: audit and rebuild GA4, Google Ads, and Meta conversion tracking — a manual spreadsheet path or a governed MCP agent path.">
-<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.ai/automations/measurement-repair">
+<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co/automations/measurement-repair">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -92,7 +92,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   @media(max-width:560px){.au-gate-fields{grid-template-columns:1fr}.au-gate{padding:26px 20px}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"How to build Measurement Repair","description":"Measurement Repair build guide: audit and rebuild GA4, Google Ads, and Meta conversion tracking — a manual spreadsheet path or a governed MCP agent path.","url":"https://campaignautomation.ai/automations/measurement-repair","isPartOf":{"@type":"WebSite","name":"Campaign Automation AI","url":"https://campaignautomation.ai"},"isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://campaignautomation.ai/"},{"@type":"ListItem","position":2,"name":"Automations","item":"https://campaignautomation.ai/automations"},{"@type":"ListItem","position":3,"name":"Measurement Repair","item":"https://campaignautomation.ai/automations/measurement-repair"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"How to build Measurement Repair","description":"Measurement Repair build guide: audit and rebuild GA4, Google Ads, and Meta conversion tracking — a manual spreadsheet path or a governed MCP agent path.","url":"https://campaignautomation.co/automations/measurement-repair","isPartOf":{"@type":"WebSite","name":"Campaign Automation AI","url":"https://campaignautomation.co"},"isAccessibleForFree":true},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://campaignautomation.co/"},{"@type":"ListItem","position":2,"name":"Automations","item":"https://campaignautomation.co/automations"},{"@type":"ListItem","position":3,"name":"Measurement Repair","item":"https://campaignautomation.co/automations/measurement-repair"}]}]}
 </script>
 <script defer src="/js/consent.js"></script>
 </head>
@@ -230,7 +230,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="section-label"><span class="label-signal">Before you start</span></p>
     <h2 class="display" style="margin-bottom:8px">Prerequisites.</h2>
     <div class="au-kv"><div class="kw-row"><div class="kw-term">Admin access to Google Tag Manager (or whichever tag manager runs your site)</div><div class="kw-vol">&#10003;</div></div><div class="kw-row"><div class="kw-term">Admin or editor access to GA4, Google Ads conversion settings, and Meta Events Manager</div><div class="kw-vol">&#10003;</div></div><div class="kw-row"><div class="kw-term">An agreed definition of what counts as a conversion and what revenue value it carries</div><div class="kw-vol">&#10003;</div></div><div class="kw-row"><div class="kw-term">A way to fire test conversions without polluting live data (a test payment mode or filtered test events)</div><div class="kw-vol">&#10003;</div></div></div>
-    <div class="au-setup-box">New to the stack? Set up your environment first — data access, workspace, integration platforms, and the agent layer are covered once in <a href="/automations/setup">Environments &amp; tooling</a>. Not sure where the waste is yet? An automated <a href="https://auditdemand.com/?utm_source=campaignautomation.ai&amp;utm_medium=referral&amp;utm_campaign=build-guide" target="_blank" rel="noopener">AuditDemand audit&nbsp;&#8599;</a> quantifies it before you build.</div>
+    <div class="au-setup-box">New to the stack? Set up your environment first — data access, workspace, integration platforms, and the agent layer are covered once in <a href="/automations/setup">Environments &amp; tooling</a>. Not sure where the waste is yet? An automated <a href="https://auditdemand.com/?utm_source=campaignautomation.co&amp;utm_medium=referral&amp;utm_campaign=build-guide" target="_blank" rel="noopener">AuditDemand audit&nbsp;&#8599;</a> quantifies it before you build.</div>
   </section>
 
   <section class="section bone reveal">
@@ -271,7 +271,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <label class="au-gate-consent"><input type="checkbox" name="marketing-consent" value="yes" required>Email me when new build guides and practical automation content ship. Unsubscribe anytime, one click.</label>
         <div class="au-gate-captcha" data-netlify-recaptcha="true"></div>
         <button type="submit" class="btn-primary">Keep me posted &rarr;</button>
-        <p class="au-gate-fine">We only email when there's something worth building — every email has a one-click unsubscribe, and you can withdraw consent anytime. Consent requested by Campaign Automation AI, Caledon, Ontario &middot; <a href="mailto:hello@campaignautomation.ai">hello@campaignautomation.ai</a>.</p>
+        <p class="au-gate-fine">We only email when there's something worth building — every email has a one-click unsubscribe, and you can withdraw consent anytime. Consent requested by Campaign Automation AI, Caledon, Ontario &middot; <a href="mailto:hello@campaignautomation.co">hello@campaignautomation.co</a>.</p>
       </form>
     </div>
   </section>
@@ -311,7 +311,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="footer-brand-col">
         <a href="/" class="footer-brand" aria-label="Campaign Automation AI — home">Campaign Automation<span>.</span>AI</a>
         <p class="footer-desc">AI that cuts wasted ad spend on the stack you already run — inside guardrails your team controls. Built by the ClickShift team, in paid media since 2015.</p>
-        <a href="mailto:hello@campaignautomation.ai" class="footer-contact">hello@campaignautomation.ai</a>
+        <a href="mailto:hello@campaignautomation.co" class="footer-contact">hello@campaignautomation.co</a>
       </div>
       <nav class="footer-col" aria-label="Solutions links">
         <div class="footer-col-label">Solutions</div>
@@ -346,13 +346,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a href="/resources/glossary">Glossary</a>
         <a href="/about">About</a>
         <a href="/trust">Trust &amp; compliance</a>
-        <a href="https://auditdemand.com/?utm_source=campaignautomation.ai&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AuditDemand &#8599;</a>
-        <a href="https://automatesales.ai/?utm_source=campaignautomation.ai&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AutomateSales &#8599;</a>
-        <a href="https://b2bhighlights.com/?utm_source=campaignautomation.ai&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">B2B Highlights &#8599;</a>
+        <a href="https://auditdemand.com/?utm_source=campaignautomation.co&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AuditDemand &#8599;</a>
+        <a href="https://automatesales.ai/?utm_source=campaignautomation.co&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AutomateSales &#8599;</a>
+        <a href="https://b2bhighlights.com/?utm_source=campaignautomation.co&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">B2B Highlights &#8599;</a>
       </nav>
     </div>
     <div class="footer-bottom">
-      <div class="footer-copy">&copy; 2026 campaignautomation.ai &middot; Built in Caledon, Ontario &middot; Serving teams across North America</div>
+      <div class="footer-copy">&copy; 2026 campaignautomation.co &middot; Built in Caledon, Ontario &middot; Serving teams across North America</div>
       <div class="footer-tagline">Move quickly. Do big things<span class="blink-dot" aria-hidden="true">.</span></div>
       <button class="footer-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">&uarr; Top</button>
     </div>

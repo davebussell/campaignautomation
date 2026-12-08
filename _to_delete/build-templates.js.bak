@@ -103,8 +103,8 @@ function head(o) {
 ${GTMHEAD}
 <title>${o.title}</title>
 <meta name="description" content="${escAttr(o.desc)}">
-<link rel="canonical" href="https://campaignautomation.ai${o.path}">
-<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.ai${o.path}">
+<link rel="canonical" href="https://campaignautomation.co${o.path}">
+<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co${o.path}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -134,11 +134,11 @@ ${s || ''}
 </html>
 `;
 const ld = (name, desc, url) => JSON.stringify({ '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebPage', name, description: desc, url: 'https://campaignautomation.ai' + url, isPartOf: { '@type': 'WebSite', name: 'Campaign Automation AI', url: 'https://campaignautomation.ai' } },
+  { '@type': 'WebPage', name, description: desc, url: 'https://campaignautomation.co' + url, isPartOf: { '@type': 'WebSite', name: 'Campaign Automation AI', url: 'https://campaignautomation.co' } },
   { '@type': 'BreadcrumbList', itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.ai/' },
-    { '@type': 'ListItem', position: 2, name: 'Templates & Prompt Packs', item: 'https://campaignautomation.ai/resources/templates' },
-    { '@type': 'ListItem', position: 3, name, item: 'https://campaignautomation.ai' + url }
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://campaignautomation.co/' },
+    { '@type': 'ListItem', position: 2, name: 'Templates & Prompt Packs', item: 'https://campaignautomation.co/resources/templates' },
+    { '@type': 'ListItem', position: 3, name, item: 'https://campaignautomation.co' + url }
   ].slice(0, url === '/resources/templates' ? 2 : 3) }
 ] });
 
@@ -371,12 +371,12 @@ ${catSections}
         form.style.display='none';
         msg.style.display='block';
         msg.style.color='var(--signal)';
-        msg.textContent='\\u2713 Check your inbox \\u2014 the template pack is on its way. If it doesn\\u2019t arrive in a few minutes, email hello@campaignautomation.ai.';
+        msg.textContent='\\u2713 Check your inbox \\u2014 the template pack is on its way. If it doesn\\u2019t arrive in a few minutes, email hello@campaignautomation.co.';
       })
       .catch(function(){
         msg.style.display='block';
         msg.style.color='#FFE200';
-        msg.textContent='Something went wrong \\u2014 email hello@campaignautomation.ai and we\\u2019ll send the pack directly.';
+        msg.textContent='Something went wrong \\u2014 email hello@campaignautomation.co and we\\u2019ll send the pack directly.';
       });
   });
 })();
@@ -391,7 +391,7 @@ ${catSections}
   let sm = fs.readFileSync(smPath, 'utf8');
   let added = 0;
   for (const it of ITEMS) {
-    const loc = 'https://campaignautomation.ai/resources/templates/' + it.slug + '/';
+    const loc = 'https://campaignautomation.co/resources/templates/' + it.slug + '/';
     if (!sm.includes(loc)) { sm = sm.replace('</urlset>', '  <url>\n    <loc>' + loc + '</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>\n</urlset>'); added++; }
   }
   fs.writeFileSync(smPath, sm, 'utf8');

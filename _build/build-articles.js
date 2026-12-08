@@ -130,7 +130,7 @@ const FOOTER = `<footer class="site-footer" role="contentinfo" aria-label="Site 
       <div class="footer-brand-col">
         <a href="/" class="footer-brand" aria-label="Campaign Automation AI — home">Campaign Automation<span>.</span>AI</a>
         <p class="footer-desc">AI that cuts wasted ad spend on the stack you already run — inside guardrails your team controls. Built by the ClickShift team, in paid media since 2015.</p>
-        <a href="mailto:hello@campaignautomation.ai" class="footer-contact">hello@campaignautomation.ai</a>
+        <a href="mailto:hello@campaignautomation.co" class="footer-contact">hello@campaignautomation.co</a>
       </div>
       <nav class="footer-col" aria-label="Solutions links">
         <div class="footer-col-label">Solutions</div>
@@ -165,13 +165,13 @@ const FOOTER = `<footer class="site-footer" role="contentinfo" aria-label="Site 
         <a href="/resources/glossary">Glossary</a>
         <a href="/about">About</a>
         <a href="/trust">Trust &amp; compliance</a>
-        <a href="https://auditdemand.com/?utm_source=campaignautomation.ai&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AuditDemand &#8599;</a>
-        <a href="https://automatesales.ai/?utm_source=campaignautomation.ai&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AutomateSales &#8599;</a>
-        <a href="https://b2bhighlights.com/?utm_source=campaignautomation.ai&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">B2B Highlights &#8599;</a>
+        <a href="https://auditdemand.com/?utm_source=campaignautomation.co&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AuditDemand &#8599;</a>
+        <a href="https://automatesales.ai/?utm_source=campaignautomation.co&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">AutomateSales &#8599;</a>
+        <a href="https://b2bhighlights.com/?utm_source=campaignautomation.co&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">B2B Highlights &#8599;</a>
       </nav>
     </div>
     <div class="footer-bottom">
-      <div class="footer-copy">&copy; 2026 campaignautomation.ai &middot; Built in Caledon, Ontario &middot; Serving teams across North America</div>
+      <div class="footer-copy">&copy; 2026 campaignautomation.co &middot; Built in Caledon, Ontario &middot; Serving teams across North America</div>
       <div class="footer-tagline">Move quickly. Do big things<span class="blink-dot" aria-hidden="true">.</span></div>
       <button class="footer-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">&uarr; Top</button>
     </div>
@@ -179,7 +179,7 @@ const FOOTER = `<footer class="site-footer" role="contentinfo" aria-label="Site 
 </footer>`;
 
 function pageHtml(a) {
-  const url = `https://campaignautomation.ai/resources/${a.slug}`;
+  const url = `https://campaignautomation.co/resources/${a.slug}`;
   const fullTitle = `${a.title} | Campaign Automation AI`;
   const ld = {
     "@context": "https://schema.org",
@@ -190,14 +190,14 @@ function pageHtml(a) {
         "description": a.metaDescription,
         "url": url,
         "mainEntityOfPage": { "@type": "WebPage", "@id": url },
-        "author": { "@type": "Organization", "name": "Campaign Automation AI", "url": "https://campaignautomation.ai" },
-        "publisher": { "@type": "Organization", "name": "Campaign Automation AI", "url": "https://campaignautomation.ai" }
+        "author": { "@type": "Organization", "name": "Campaign Automation AI", "url": "https://campaignautomation.co" },
+        "publisher": { "@type": "Organization", "name": "Campaign Automation AI", "url": "https://campaignautomation.co" }
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campaignautomation.ai/" },
-          { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://campaignautomation.ai/resources/articles" },
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://campaignautomation.co/" },
+          { "@type": "ListItem", "position": 2, "name": "Articles", "item": "https://campaignautomation.co/resources/articles" },
           { "@type": "ListItem", "position": 3, "name": a.breadcrumbShort, "item": url }
         ]
       }
@@ -307,7 +307,7 @@ let sm = fs.readFileSync(smPath, 'utf8');
 let entries = '';
 for (const a of articles) {
   if (!a || !a.slug) continue;
-  const loc = `https://campaignautomation.ai/resources/${a.slug}`;
+  const loc = `https://campaignautomation.co/resources/${a.slug}`;
   if (sm.includes(`<loc>${loc}</loc>`)) continue; // idempotent
   entries += `  <url>
     <loc>${loc}</loc>

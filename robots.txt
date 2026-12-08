@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clickshift.ca/sitemap.xml
+Sitemap: https://campaignautomation.co/sitemap.xml
