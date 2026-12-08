@@ -18,6 +18,9 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
 - 2026-12-08: that live state was committed here (it had never reached GitHub, so a push would have revived the old
   redirect to clickshift.ca), checked file by file against the live site. Same day, clickshift.ca/campaignautomation/*
   started forwarding here page by page, and campaignautomation.ai (project `campaignautomation-ai`) 301s every path here.
+  Seven resource pages that had only ever lived on clickshift.ca/campaignautomation/resources/ (written 2026-10-05 to
+  cover the old .ai search queries) were moved here with their articles-index links and sitemap entries, so every
+  forwarded clickshift.ca page has a matching page here.
   **Never point this site back at clickshift.ca/campaignautomation/: that would now loop.**
 
 ## Files that are not the public site
