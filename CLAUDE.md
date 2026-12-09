@@ -23,5 +23,15 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
   forwarded clickshift.ca page has a matching page here.
   **Never point this site back at clickshift.ca/campaignautomation/: that would now loop.**
 
+- 2026-12-09: **light mode is the default; the original dark design is the dark mode** (Dave's request of 2026-12-08:
+  "default be a light mode ... I like the feel of b2bhighlight.com"). Commit `40a6ff4`, deploy `6b199f9d518e0d0fb12073da`.
+  `css/style.css` `:root` holds the light tokens; `:root[data-theme="dark"]` holds the original values token for token, so
+  dark renders as before. Every page's `<head>` has a one-line script before the stylesheet that sets `data-theme` from
+  localStorage `ca-theme` (default light) before first paint; `js/main.js` adds the switch to the header nav and the top
+  of the phone menu. Light-only rules live under `:root:not([data-theme="dark"])` at the end of `style.css`.
+  **Keep it that way:** never hard-code a theme colour. Use the tokens (`--canvas`, `--bone`, `--ink`, `--signal`,
+  `--on-signal` for text on a signal fill, `--slate`, `--mist`, `--border`, and the `--*-rgb` triplets inside `rgba()`).
+  The `_build/` generators carry the same head script.
+
 ## Files that are not the public site
 `_build/` (generators and content sources), `_to_delete/` and this `CLAUDE.md` are blocked with 404 rules in `_redirects`.
