@@ -33,5 +33,11 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
   `--on-signal` for text on a signal fill, `--slate`, `--mist`, `--border`, and the `--*-rgb` triplets inside `rgba()`).
   The `_build/` generators carry the same head script.
 
+- 2026-12-09: **links inside a page hero's paragraph take the site's link style in both themes.** Commit `5fc455d`, deploy
+  `6b19a6610acf88c1e6c72b61`. The "automated campaign optimization" link on /automations/ (written by
+  `_build/build-automations.js` into the `.page-hero` paragraph) had no rule and showed in browser blue. `css/style.css`
+  now has `.page-hero p a` / `:hover` beside `.page-hero p`, the same as `.hero-sub a`: `--bone` text, a `--signal-rgb`
+  underline, `--signal` on hover. Checked live at 375 and 1280 in light and dark: one h1, no sideways scroll.
+
 ## Files that are not the public site
 `_build/` (generators and content sources), `_to_delete/` and this `CLAUDE.md` are blocked with 404 rules in `_redirects`.
