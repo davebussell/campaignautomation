@@ -39,5 +39,16 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
   now has `.page-hero p a` / `:hover` beside `.page-hero p`, the same as `.hero-sub a`: `--bone` text, a `--signal-rgb`
   underline, `--signal` on hover. Checked live at 375 and 1280 in light and dark: one h1, no sideways scroll.
 
+- 2026-12-09: **home and audit page copy in plain words** (from ChatGPT's Dec 9 review). Commit `7021694`, deploy
+  `6b19aedd188895fefb4e0714`. `index.html` (hand-written, not generated): the case-study figure's caption "CPA · 90 days ·
+  TAI-logged" became "Cost per acquisition in 90 days, every change logged" (TAI, the Trigger-Action-Impact framework, is not
+  explained on the home page); "Then the system compounds." became "Then the Strategy Portal keeps the recommendations current,
+  month over month." (step 03); the photo band's "Guardrails are the lines on the court." became "Read-only by default. Every
+  change logged and reversible." (what the Trust cards say). `/solutions/campaign-audit/`: the `audit-request` form requires
+  four fields (name, email, website, monthly ad spend; the challenge box is optional), so "Three quick fields" and "Three
+  fields at the top of this page" now say four. Field names unchanged. Checked live: the new strings, one h1, one GA4, one
+  Clarity; `/CLAUDE.md` 404. Not changed: `/results/` still shows "TAI-logged" in its page meta, and the audit is not called
+  paid on its own page, so the "Book your Audit" labels stay.
+
 ## Files that are not the public site
 `_build/` (generators and content sources), `_to_delete/` and this `CLAUDE.md` are blocked with 404 rules in `_redirects`.
