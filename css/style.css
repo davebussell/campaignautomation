@@ -811,6 +811,8 @@ p.lead{font-size:clamp(16px,1.4vw,19px);color:var(--mist2);line-height:1.7;font-
   line-height:1.02;letter-spacing:-.025em;max-width:900px;margin-bottom:20px;
 }
 .page-hero p{font-size:clamp(16px,1.4vw,19px);color:var(--mist2);max-width:640px;line-height:1.7;font-weight:300}
+.page-hero p a{color:var(--bone);text-decoration:underline;text-decoration-color:rgba(var(--signal-rgb),.45);text-underline-offset:3px;transition:color .15s}
+.page-hero p a:hover{color:var(--signal)}
 .page-hero .page-meta{display:flex;gap:16px;margin-top:20px;flex-wrap:wrap}
 .page-hero .page-meta span{
   font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;
