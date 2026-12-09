@@ -30,6 +30,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Sprint Prep Resources — Campaign Automation AI">
 <meta name="twitter:description" content="Everything you need before your first automation sprint. Tier-specific checklists, templates, prompt packs, and a clear next action based on your Readiness Score.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
 .sp-wrap{max-width:880px;margin:0 auto;padding:0 24px 80px}
@@ -479,7 +480,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           ${tk !== 'siloed' ? `<div class="rc-check-item"><span class="rc-check-icon">→</span><div><strong>Download your resources</strong><span>The resource library below includes templates and prompt packs matched to your tier.</span></div></div>` : ''}
         </div>
         <div style="margin-top:16px;display:flex;gap:12px;flex-wrap:wrap">
-          <a href="/automations#leapfrog" style="font-family:var(--f-mono);font-size:11px;color:var(--signal);text-decoration:none;letter-spacing:.06em;border-bottom:1px solid rgba(200,241,53,.3);padding-bottom:1px">See Leapfrog Sprints →</a>
+          <a href="/automations#leapfrog" style="font-family:var(--f-mono);font-size:11px;color:var(--signal);text-decoration:none;letter-spacing:.06em;border-bottom:1px solid rgba(var(--signal-rgb),.3);padding-bottom:1px">See Leapfrog Sprints →</a>
           <a href="/tools/readiness-score" style="font-family:var(--f-mono);font-size:11px;color:var(--mist2);text-decoration:none;letter-spacing:.06em;border-bottom:1px solid var(--border);padding-bottom:1px">View your full scorecard →</a>
         </div>
       </div>

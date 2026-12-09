@@ -27,6 +27,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="One dataset, end to end — a worked example">
 <meta name="twitter:description" content="One real dataset taken end to end: a messy search-terms export, $1,210.90 of wasted spend found, six negative keywords chosen, guardrails written, and the weekly loop that repeats it. Every step free.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
   .tool-panel{background:var(--slate);border:1px solid var(--border);border-radius:8px;padding:26px}
@@ -41,8 +42,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .tool-table th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mist);text-align:left;padding:11px 14px;background:rgba(255,255,255,.03);border-bottom:1px solid var(--border)}
   .tool-table td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--mist2);font-variant-numeric:tabular-nums}
   .tool-table tr:last-child td{border-bottom:none}
-  .tool-table .neg{color:#E05A4E}
-  .tool-out{background:var(--ink);border:1px solid var(--border);border-radius:6px;padding:16px 18px;font-family:var(--f-mono);font-size:12.5px;line-height:1.7;color:var(--mist2);white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto}
+  .tool-table .neg{color:var(--risk)}
+  .tool-out{background:var(--canvas);border:1px solid var(--border);border-radius:6px;padding:16px 18px;font-family:var(--f-mono);font-size:12.5px;line-height:1.7;color:var(--mist2);white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto}
   .table-wrap{overflow-x:auto}
   @media(max-width:400px){.stat-grid{grid-template-columns:1fr 1fr !important}}
 </style>
@@ -394,7 +395,7 @@ IMPACT   $1,210.90/period of zero-conversion spend
         <p style="font-size:14.5px;color:var(--mist2);line-height:1.7;margin:0 0 16px">The sample takes one click. Your own account takes about ten minutes &mdash; export, paste, read &mdash; and usually pays for the afternoon. Nothing you paste leaves your browser.</p>
         <a href="/tools/ppc-waste-finder" class="btn-ghost">Run your own export &rarr;</a>
       </div>
-      <div class="tool-panel" style="border-color:rgba(200,241,53,.3)">
+      <div class="tool-panel" style="border-color:rgba(var(--signal-rgb),.3)">
         <h3>Then build the loop</h3>
         <p style="font-size:14.5px;color:var(--mist2);line-height:1.7;margin:0 0 16px">Everything this page did by hand, as a governed weekly automation on your own stack: the build guide is free, and stage four of the training path walks you into it.</p>
         <a href="/automations/ppc-intelligence" class="btn-ghost">Open the build guide &rarr;</a>

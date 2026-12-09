@@ -143,7 +143,7 @@ const AUTO_CSS = `  .au-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18p
   .section.bone .au-note{color:#666}
   .au-kv{border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-top:22px;max-width:760px}
   .au-kv .kw-row{padding:13px 18px}
-  .au-guard{border:1px solid var(--signal-dim);background:rgba(200,241,53,.04);border-radius:8px;padding:22px 24px;max-width:760px;margin-top:22px}
+  .au-guard{border:1px solid var(--signal-dim);background:rgba(var(--signal-rgb),.04);border-radius:8px;padding:22px 24px;max-width:760px;margin-top:22px}
   .au-guard ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
   .au-guard li{position:relative;padding-left:24px;color:var(--mist2);font-size:14px;line-height:1.6}
   .au-guard li::before{content:'\\2713';position:absolute;left:0;color:var(--signal)}
@@ -159,7 +159,7 @@ const AUTO_CSS = `  .au-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18p
   .au-chips{display:flex;gap:8px;flex-wrap:wrap}
   .au-fchip{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;background:transparent;color:var(--mist2);border:1px solid var(--border);padding:8px 12px;cursor:pointer;transition:all .13s;border-radius:3px;white-space:nowrap}
   .au-fchip:hover{border-color:var(--mist2);color:var(--bone)}
-  .au-fchip.on{background:var(--signal);color:var(--ink);border-color:var(--signal);font-weight:600}
+  .au-fchip.on{background:var(--signal);color:var(--on-signal);border-color:var(--signal);font-weight:600}
   .au-count{font-family:var(--f-mono);font-size:12px;color:var(--mist);letter-spacing:.04em;margin:0 0 18px}
   .au-count b{color:var(--signal)}
   .au-paths{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:760px}
@@ -167,7 +167,7 @@ const AUTO_CSS = `  .au-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18p
   .au-path b{display:block;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--signal);margin-bottom:8px}
   .au-path p{font-size:13.5px;color:var(--mist2);line-height:1.6;margin:0}
   @media(max-width:760px){.au-paths{grid-template-columns:1fr}}
-  .au-gate{border:2px solid var(--signal);border-radius:10px;padding:34px 32px;max-width:760px;margin-top:22px;box-shadow:0 0 60px rgba(200,241,53,.07)}
+  .au-gate{border:2px solid var(--signal);border-radius:10px;padding:34px 32px;max-width:760px;margin-top:22px;box-shadow:0 0 60px rgba(var(--signal-rgb),.07)}
   .au-gate h2{font-family:var(--f-display);font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.01em;color:var(--bone);margin:0 0 10px}
   .au-gate-sub{font-size:14.5px;color:var(--mist2);line-height:1.65;margin:0 0 8px;max-width:640px}
   .au-gate-list{list-style:none;padding:0;margin:14px 0 22px;display:grid;gap:8px}
@@ -207,6 +207,7 @@ ${GTMHEAD}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
 ${AUTO_CSS}

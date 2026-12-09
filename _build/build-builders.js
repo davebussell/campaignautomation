@@ -113,9 +113,9 @@ const CSS = `  .bld-av{border-radius:16px;flex:0 0 auto}
   .bld-tag{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.02em;color:var(--mist2);border:1px solid var(--border);border-radius:4px;padding:4px 8px;white-space:nowrap}
   .bld-tag.sig{color:var(--signal);border-color:var(--signal-dim)}
   .bld-badge{display:inline-block;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--signal);border:1px solid var(--signal-dim);border-radius:3px;padding:3px 8px;align-self:flex-start}
-  .bld-badge.founder{color:var(--ink);background:var(--signal);border-color:var(--signal)}
+  .bld-badge.founder{color:var(--on-signal);background:var(--signal);border-color:var(--signal)}
   .bld-card{border:1px solid var(--border);border-radius:10px;padding:24px;background:var(--slate);display:flex;flex-direction:column;gap:14px;min-width:0}
-  .bld-founder{border-color:var(--signal-dim);background:linear-gradient(180deg,rgba(200,241,53,.04),transparent)}
+  .bld-founder{border-color:var(--signal-dim);background:linear-gradient(180deg,rgba(var(--signal-rgb),.04),transparent)}
   .bld-founder-wrap{max-width:560px}
   .bld-head{display:flex;gap:14px;align-items:center}
   .bld-id{min-width:0}
@@ -155,7 +155,7 @@ const CSS = `  .bld-av{border-radius:16px;flex:0 0 auto}
   .bld-form input,.bld-form select,.bld-form textarea{background:var(--slate2);border:1px solid var(--border);border-radius:6px;color:var(--bone);font-family:var(--f-body);font-size:14px;padding:11px 13px;outline:none;transition:border-color .15s;width:100%;box-sizing:border-box}
   .bld-form input:focus,.bld-form select:focus,.bld-form textarea:focus{border-color:var(--signal)}
   .bld-form .btn-primary{margin-top:4px}
-  .bld-thanks{border:1px solid var(--signal-dim);background:rgba(200,241,53,.05);border-radius:8px;padding:28px}
+  .bld-thanks{border:1px solid var(--signal-dim);background:rgba(var(--signal-rgb),.05);border-radius:8px;padding:28px}
   .bld-thanks b{font-family:var(--f-display);font-size:18px;color:var(--bone);display:block;margin-bottom:8px}
   .bld-thanks p{color:var(--mist2);font-size:14px;line-height:1.6;margin:0}
   @media(max-width:900px){.bld-join-grid{grid-template-columns:1fr;gap:30px}.role-card:hover,.bld-card:hover{border-color:var(--border)}.bld-founder:hover{border-color:var(--signal-dim)}}`;
@@ -163,7 +163,7 @@ const CSS = `  .bld-av{border-radius:16px;flex:0 0 auto}
 const DETAIL_CSS = `  .bld-av{border-radius:16px;flex:0 0 auto}
   .bld-tag{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.02em;color:var(--mist2);border:1px solid var(--border);border-radius:4px;padding:4px 8px;white-space:nowrap}
   .bld-tag.sig{color:var(--signal);border-color:var(--signal-dim)}
-  .bld-badge{display:inline-block;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--ink);background:var(--signal);border-radius:3px;padding:3px 8px}
+  .bld-badge{display:inline-block;font-family:var(--f-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;color:var(--on-signal);background:var(--signal);border-radius:3px;padding:3px 8px}
   .bd-back{font-family:var(--f-mono);font-size:12px;color:var(--mist);text-decoration:none;letter-spacing:.03em}
   .bd-back:hover{color:var(--signal)}
   .bd-hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:18px}
@@ -188,6 +188,7 @@ ${GTMHEAD}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
 ${o.style}

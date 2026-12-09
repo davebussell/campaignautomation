@@ -73,7 +73,7 @@ const CSS = `  .tpl-grid{display:grid;grid-template-columns:repeat(auto-fill,min
   .tpl-artifact{border:1px solid var(--border);border-radius:10px;overflow:hidden;margin-top:26px;background:var(--slate2)}
   .tpl-artifact-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--border);background:var(--slate)}
   .tpl-artifact-bar b{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mist2);font-weight:500}
-  .tpl-copy{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.04em;background:var(--signal);color:var(--ink);border:none;border-radius:4px;padding:8px 14px;cursor:pointer;font-weight:600}
+  .tpl-copy{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.04em;background:var(--signal);color:var(--on-signal);border:none;border-radius:4px;padding:8px 14px;cursor:pointer;font-weight:600}
   .tpl-copy:hover{filter:brightness(1.07)}
   .tpl-artifact pre{margin:0;padding:20px 22px;max-height:620px;overflow:auto;font-family:var(--f-mono);font-size:12.5px;line-height:1.62;color:var(--mist2);white-space:pre-wrap;overflow-wrap:break-word}
   .tpl-steps{list-style:none;padding:0;margin:26px 0 0;counter-reset:tp}
@@ -81,7 +81,7 @@ const CSS = `  .tpl-grid{display:grid;grid-template-columns:repeat(auto-fill,min
   .tpl-steps li:last-child{border-bottom:none}
   .tpl-steps li::before{content:"0" counter(tp);position:absolute;left:0;top:18px;font-family:var(--f-display);font-size:24px;font-weight:800;color:var(--slate2)}
   .tpl-steps li strong{color:var(--bone)}
-  .tpl-fields-panel{border:1px solid var(--signal-dim);border-radius:10px;background:rgba(200,241,53,.03);overflow:hidden;margin-top:22px}
+  .tpl-fields-panel{border:1px solid var(--signal-dim);border-radius:10px;background:rgba(var(--signal-rgb),.03);overflow:hidden;margin-top:22px}
   .tpl-fields-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid var(--border)}
   .tpl-fields-head b{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--signal);font-weight:600}
   .tpl-fields-meta{display:flex;align-items:center;gap:16px}
@@ -108,6 +108,7 @@ ${GTMHEAD}
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
 ${CSS}
@@ -375,7 +376,7 @@ ${catSections}
       })
       .catch(function(){
         msg.style.display='block';
-        msg.style.color='#FFE200';
+        msg.style.color='var(--warn)';
         msg.textContent='Something went wrong \\u2014 email hello@campaignautomation.co and we\\u2019ll send the pack directly.';
       });
   });

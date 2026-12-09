@@ -152,7 +152,7 @@ const chipCss = `<style>
   .art-chips{display:flex;gap:8px;flex-wrap:wrap}
   .art-chip{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;background:transparent;color:var(--mist2);border:1px solid var(--border);padding:8px 12px;cursor:pointer;transition:all .13s;border-radius:3px;white-space:nowrap}
   .art-chip:hover{border-color:var(--mist2);color:var(--bone)}
-  .art-chip.on{background:var(--signal);color:var(--ink);border-color:var(--signal);font-weight:600}
+  .art-chip.on{background:var(--signal);color:var(--on-signal);border-color:var(--signal);font-weight:600}
   .art-search{position:relative;flex:0 0 210px}
   #artq{width:100%;background:var(--slate2);border:1px solid var(--border);color:var(--bone);font-family:var(--f-mono);font-size:13px;padding:9px 12px;outline:none;transition:border-color .15s;box-sizing:border-box;border-radius:4px}
   #artq:focus{border-color:var(--signal)}
@@ -184,6 +184,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 ${chipCss}
 <script type="application/ld+json">
@@ -335,6 +336,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">
 ${JSON.stringify(landLd,null,0)}

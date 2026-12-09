@@ -27,13 +27,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="PPC Waste Finder — free, in your browser">
 <meta name="twitter:description" content="Paste your Google Ads search-terms report and find wasted spend, worst offenders and copy-ready negative keywords — free, in your browser, data never uploaded.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
   .tool-panel{background:var(--slate);border:1px solid var(--border);border-radius:8px;padding:26px}
   .tool-panel h3{font-family:var(--f-display);font-size:18px;font-weight:700;color:var(--bone);margin:0 0 12px}
   .tool-label{display:block;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);margin:16px 0 6px}
   .tool-label:first-of-type{margin-top:0}
-  .tool-in,.tool-area{width:100%;background:var(--ink);border:1px solid var(--border);color:var(--bone);font-family:var(--f-mono);font-size:13.5px;padding:11px 12px;border-radius:5px;outline:none;transition:border-color .15s;box-sizing:border-box}
+  .tool-in,.tool-area{width:100%;background:var(--canvas);border:1px solid var(--border);color:var(--bone);font-family:var(--f-mono);font-size:13.5px;padding:11px 12px;border-radius:5px;outline:none;transition:border-color .15s;box-sizing:border-box}
   .tool-in:focus,.tool-area:focus{border-color:var(--signal)}
   .tool-area{min-height:170px;resize:vertical;line-height:1.5}
   .tool-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
@@ -50,8 +51,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .tool-table th{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--mist);text-align:left;padding:11px 14px;background:rgba(255,255,255,.03);border-bottom:1px solid var(--border)}
   .tool-table td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--mist2);font-variant-numeric:tabular-nums}
   .tool-table tr:last-child td{border-bottom:none}
-  .tool-table .neg{color:#E05A4E}
-  .tool-out{background:var(--ink);border:1px solid var(--border);border-radius:6px;padding:16px 18px;font-family:var(--f-mono);font-size:12.5px;line-height:1.7;color:var(--mist2);white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto}
+  .tool-table .neg{color:var(--risk)}
+  .tool-out{background:var(--canvas);border:1px solid var(--border);border-radius:6px;padding:16px 18px;font-family:var(--f-mono);font-size:12.5px;line-height:1.7;color:var(--mist2);white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto}
   .tool-slider{width:100%;accent-color:var(--signal)}
   .tool-flex{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
   .tool-flex output{font-family:var(--f-mono);font-size:13px;color:var(--signal);font-variant-numeric:tabular-nums}
@@ -265,7 +266,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <button type="button" class="tool-ghostbtn" id="wf-dl">Download .csv</button>
           </div>
         </div>
-        <div class="tool-panel" style="border-color:rgba(200,241,53,.3)">
+        <div class="tool-panel" style="border-color:rgba(var(--signal-rgb),.3)">
           <h3>This is a one-time snapshot. The loop is the point.</h3>
           <p style="font-size:14px;color:var(--mist2);line-height:1.7;margin:0 0 14px">You just did by hand what an automation does every week without being asked: read the report, find the leak, propose the negatives. The free build guide shows both paths — spreadsheet cadence or MCP integration.</p>
           <a href="/automations/ppc-intelligence" class="btn-ghost">Automate this weekly →</a>
@@ -282,7 +283,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="tool-note" id="wf-mail-note" hidden></p>
       </div>
     </div>
-    <p id="wf-err" hidden style="margin-top:20px;color:#E05A4E;font-size:14px"></p>
+    <p id="wf-err" hidden style="margin-top:20px;color:var(--risk);font-size:14px"></p>
   </section>
 </main>
 

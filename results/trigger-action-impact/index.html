@@ -30,6 +30,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Trigger/Action/Impact · The Self-Improving Automation Loop">
 <meta name="twitter:description" content="The TAI framework: a scheduled AI agent watches for a trigger, acts on your ad account through MCP, logs the impact, and feeds every result back to refine the next decision. Full documentation.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">
 {
@@ -79,7 +80,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .tai-sidebar nav a{font-family:var(--f-mono);font-size:13px;color:#555;text-decoration:none;padding:8px 12px;border-radius:6px;border-left:2px solid transparent;transition:color .2s,border-color .2s,background .2s}
 .tai-sidebar nav.pillar-nav a{display:block;min-height:0;border-bottom:none;font-size:13px;color:#555;padding:8px 12px}
 .tai-sidebar nav a:hover{color:var(--ink);border-left-color:var(--signal)}
-.tai-sidebar nav.pillar-nav a:hover,.tai-sidebar nav.pillar-nav a.active{color:var(--ink);border-left-color:var(--signal);padding-left:12px;background:rgba(200,241,53,.12)}
+.tai-sidebar nav.pillar-nav a:hover,.tai-sidebar nav.pillar-nav a.active{color:var(--ink);border-left-color:var(--signal);padding-left:12px;background:rgba(var(--signal-rgb),.12)}
 .tai-sidebar .sidebar-label{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate2);margin-bottom:12px}
 .tai-article section{padding:48px 0;border-bottom:1px solid var(--border)}
 .tai-article section:last-child{border-bottom:none}
@@ -98,13 +99,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .tai-article h3{font-size:18px;color:var(--ink);font-weight:700;margin:28px 0 10px}
 .tai-loop{margin:6px 0 22px}
 .tai-loop-row{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
-.tai-node{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;color:var(--ink);background:#E8E5D7;border:1px solid #C4C1B2;border-radius:6px;padding:11px 16px;white-space:nowrap}
-.tai-node.accent{border-color:var(--signal);background:rgba(200,241,53,.18)}
+.tai-node{font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;font-weight:600;color:var(--ink);background:var(--bone-card);border:1px solid #C4C1B2;border-radius:6px;padding:11px 16px;white-space:nowrap}
+.tai-node.accent{border-color:var(--signal);background:rgba(var(--signal-rgb),.18)}
 .tai-arrow{color:var(--signal);font-size:16px;font-weight:700}
-.tai-loop-back{margin-top:14px;display:flex;align-items:flex-start;gap:10px;font-size:14px;color:#555;line-height:1.55;border-left:3px solid var(--signal);background:rgba(200,241,53,.06);padding:12px 16px;border-radius:0 6px 6px 0}
+.tai-loop-back{margin-top:14px;display:flex;align-items:flex-start;gap:10px;font-size:14px;color:#555;line-height:1.55;border-left:3px solid var(--signal);background:rgba(var(--signal-rgb),.06);padding:12px 16px;border-radius:0 6px 6px 0}
 .tai-loop-back-arrow{color:var(--signal);font-size:20px;font-weight:700;line-height:1.2}
 @media(max-width:560px){.tai-node{font-size:11px;padding:9px 12px}}
-.section.bone .pillar-tag.signal{color:#333;border-color:var(--signal);background:rgba(200,241,53,.18)}
+.section.bone .pillar-tag.signal{color:#333;border-color:var(--signal);background:rgba(var(--signal-rgb),.18)}
 .section.bone .gloss-link:hover{color:#333}
 .tai-article section.article-section{margin-bottom:0}
 .tai-article li{color:#444}

@@ -28,6 +28,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Campaign Automation Solutions — Audit, Sprints &amp; Strategy Portal">
 <meta name="twitter:description" content="Three ways to automate your campaigns with AI. Start with an Audit, run a focused Sprint, or subscribe to the Campaign Strategy Portal.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">
 {
@@ -83,10 +84,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .rl-tier{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:28px 16px;border-right:1px solid var(--border);text-align:center}
 .rl-badge{font-family:var(--f-mono);font-size:11px;font-weight:600;letter-spacing:.06em;padding:3px 8px;border-radius:2px;display:inline-block}
 .rl-tier-name{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--mist)}
-.rl-agentic .rl-badge{background:rgba(200,241,53,.15);color:var(--signal);border:1px solid rgba(200,241,53,.3)}
-.rl-operational .rl-badge{background:rgba(200,241,53,.08);color:var(--signal);border:1px solid rgba(200,241,53,.2)}
+.rl-agentic .rl-badge{background:rgba(var(--signal-rgb),.15);color:var(--signal);border:1px solid rgba(var(--signal-rgb),.3)}
+.rl-operational .rl-badge{background:rgba(var(--signal-rgb),.08);color:var(--signal);border:1px solid rgba(var(--signal-rgb),.2)}
 .rl-emerging .rl-badge{background:rgba(255,200,0,.08);color:#FFD700;border:1px solid rgba(255,200,0,.2)}
-.rl-siloed .rl-badge{background:rgba(213,43,30,.08);color:#E05A4E;border:1px solid rgba(213,43,30,.2)}
+.rl-siloed .rl-badge{background:rgba(var(--risk-deep-rgb),.08);color:var(--risk);border:1px solid rgba(var(--risk-deep-rgb),.2)}
 .rl-body{padding:24px 28px;display:flex;flex-direction:column;gap:8px}
 .rl-body h3{font-size:16px;font-weight:700;color:var(--bone);margin:0}
 .rl-body p{font-size:14px;color:var(--mist2);line-height:1.6;margin:0}
@@ -113,15 +114,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .wm-cell:last-child{border-right:none}
 .wm-cell p{font-size:13px;color:var(--mist2);line-height:1.6;margin:0;flex:1}
 .wm-cell-tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:2px;display:inline-block;align-self:flex-start}
-.wm-yes .wm-cell-tag{background:rgba(200,241,53,.1);color:var(--signal);border:1px solid rgba(200,241,53,.25)}
-.wm-not-yet .wm-cell-tag{background:rgba(213,43,30,.08);color:#E05A4E;border:1px solid rgba(213,43,30,.2)}
+.wm-yes .wm-cell-tag{background:rgba(var(--signal-rgb),.1);color:var(--signal);border:1px solid rgba(var(--signal-rgb),.25)}
+.wm-not-yet .wm-cell-tag{background:rgba(var(--risk-deep-rgb),.08);color:var(--risk);border:1px solid rgba(var(--risk-deep-rgb),.2)}
 .wm-cta{font-family:var(--f-mono);font-size:11px;color:var(--signal);text-decoration:none;letter-spacing:.04em;transition:opacity .15s;align-self:flex-start}
 .wm-cta:hover{opacity:.7}
 .wm-cell-axis{display:none;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist)}
 @media(max-width:700px){.wm-header,.wm-row{grid-template-columns:1fr}.wm-header{display:none}.wm-cell,.wm-row-label{border-right:none;border-bottom:1px solid var(--border)}.wm-cell-axis{display:block}}
 
 /* ── TIER 0 SCORE STATE ── */
-.tier0-scored .result-tag{color:var(--signal);border-color:rgba(200,241,53,.3)}
+.tier0-scored .result-tag{color:var(--signal);border-color:rgba(var(--signal-rgb),.3)}
 .tier0-next-steps{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
 </style>
 <script defer src="/js/consent.js"></script>

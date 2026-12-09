@@ -28,6 +28,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Campaign Measurement &amp; Instrumentation Guide">
 <meta name="twitter:description" content="Conversion tracking gaps are the most expensive silent problem in paid media. Learn how to audit, fix, and validate your measurement foundation before automating anything.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
 .rg-wrap{max-width:720px;margin:0 auto;padding:0 24px 80px}
@@ -42,10 +43,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .rg-body ul{margin:0 0 20px;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:8px}
 .rg-body ul li{font-size:15px;color:var(--mist2);line-height:1.55;padding-left:20px;position:relative}
 .rg-body ul li::before{content:"—";position:absolute;left:0;color:var(--mist);font-size:12px;top:3px}
-.rg-callout{border-left:3px solid var(--signal);padding:18px 20px;background:rgba(200,241,53,.04);margin:28px 0;border-radius:0 4px 4px 0}
+.rg-callout{border-left:3px solid var(--signal);padding:18px 20px;background:rgba(var(--signal-rgb),.04);margin:28px 0;border-radius:0 4px 4px 0}
 .rg-callout p{font-size:15px;color:var(--bone);margin:0;line-height:1.6}
 .rg-callout strong{color:var(--signal)}
-.rg-warning{border-left:3px solid #FFE200;padding:18px 20px;background:rgba(255,226,0,.04);margin:28px 0;border-radius:0 4px 4px 0}
+.rg-warning{border-left:3px solid var(--warn);padding:18px 20px;background:rgba(var(--warn-rgb),.04);margin:28px 0;border-radius:0 4px 4px 0}
 .rg-warning p{font-size:15px;color:var(--bone);margin:0;line-height:1.6}
 .rg-score-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14px}
 .rg-score-table th{font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);padding:8px 12px;text-align:left;border-bottom:1px solid var(--border)}

@@ -422,7 +422,7 @@ const styles = `<style>
   .gl-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}
   .gl-chip{font-family:var(--f-mono);font-size:11px;letter-spacing:.04em;background:transparent;color:var(--mist2);border:1px solid var(--border);padding:7px 11px;cursor:pointer;transition:all .13s;border-radius:3px;white-space:nowrap}
   .gl-chip:hover{border-color:var(--mist2);color:var(--bone)}
-  .gl-chip.on{background:var(--signal);color:var(--ink);border-color:var(--signal);font-weight:600}
+  .gl-chip.on{background:var(--signal);color:var(--on-signal);border-color:var(--signal);font-weight:600}
   .gl-group{display:flex;align-items:baseline;gap:12px;margin:38px 0 2px;padding-bottom:10px;border-bottom:1px solid var(--border)}
   .gl-group h2{font-family:var(--f-display);font-weight:700;font-size:18px;letter-spacing:-.01em;margin:0}
   .gl-group .gc{font-family:var(--f-mono);font-size:11px;color:var(--mist);letter-spacing:.06em}
@@ -432,7 +432,7 @@ const styles = `<style>
   .gl-entry .gl-def{font-size:14.5px;color:var(--mist2);line-height:1.6;align-self:center}
   .gl-entry.hit{background:var(--signal-glow);border-radius:4px;padding-left:12px;padding-right:12px}
   .gl-empty{font-family:var(--f-mono);color:var(--mist);font-size:13px;padding:50px 0;text-align:center}
-  #gl-list mark{background:var(--signal);color:var(--ink);padding:0 1px}
+  #gl-list mark{background:var(--signal);color:var(--on-signal);padding:0 1px}
   @media(max-width:680px){.gl-entry{grid-template-columns:1fr;gap:6px}}
 </style>`;
 
@@ -446,6 +446,7 @@ const page = `<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 ${styles}
 <script type="application/ld+json">

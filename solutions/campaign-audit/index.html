@@ -30,11 +30,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="twitter:title" content="Campaign Automation Audit — Your First Sprint · PPC Waste, SEO Gaps &amp; 30-Day Plan">
 <meta name="twitter:description" content="The first sprint of every engagement: a human-led review of PPC waste, SEO gaps, and an AI automation roadmap. Read-only access, nothing changed. Where working with our team begins.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>
 /* ── ABOVE-THE-FOLD HERO + INTAKE FORM ── */
 .audit-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start;padding:48px 48px 56px;border-bottom:1px solid var(--border);position:relative;scroll-margin-top:80px}
-.audit-hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(200,241,53,.05) 1px,transparent 0);background-size:32px 32px;pointer-events:none}
+.audit-hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 1px 1px,rgba(var(--signal-rgb),.05) 1px,transparent 0);background-size:32px 32px;pointer-events:none}
 .audit-hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--signal),transparent);opacity:.55}
 .audit-hero > *{position:relative;z-index:1}
 .ah-left h1{font-family:var(--f-display);font-size:clamp(38px,4.5vw,60px);font-weight:800;line-height:1.05;letter-spacing:-.025em;margin:14px 0 16px}
@@ -46,14 +47,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .audit-form-card{background:var(--slate);border:1px solid var(--border);border-top:3px solid var(--signal);border-radius:8px;padding:26px 26px 24px;position:sticky;top:88px}
 .afc-title{font-size:20px;margin:0 0 6px}
 .afc-sub{font-size:13px;color:var(--mist2);margin:0 0 18px;line-height:1.5}
-.audit-ctx{font-family:var(--f-mono);font-size:11px;color:var(--mist2);background:rgba(200,241,53,.06);border:1px solid rgba(200,241,53,.25);border-radius:5px;padding:9px 12px;margin-bottom:18px;line-height:1.6}
+.audit-ctx{font-family:var(--f-mono);font-size:11px;color:var(--mist2);background:rgba(var(--signal-rgb),.06);border:1px solid rgba(var(--signal-rgb),.25);border-radius:5px;padding:9px 12px;margin-bottom:18px;line-height:1.6}
 .audit-ctx .ac-score{color:var(--signal);font-weight:600}
 .audit-form{display:flex;flex-direction:column;gap:13px}
 .af-row{display:flex;gap:13px;flex-wrap:wrap}
 .af-field{flex:1;min-width:140px;display:flex;flex-direction:column;gap:5px}
 .af-field.af-full{flex-basis:100%}
 .af-field label{font-family:var(--f-mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--mist)}
-.audit-form input,.audit-form select,.audit-form textarea{padding:11px 13px;border:1px solid #333;background:var(--ink);color:var(--bone);font-family:var(--f-body);font-size:14px;border-radius:4px;width:100%}
+.audit-form input,.audit-form select,.audit-form textarea{padding:11px 13px;border:1px solid #333;background:var(--canvas);color:var(--bone);font-family:var(--f-body);font-size:14px;border-radius:4px;width:100%}
 .audit-form input:focus,.audit-form select:focus,.audit-form textarea:focus{outline:2px solid var(--signal);outline-offset:1px;border-color:var(--signal)}
 .audit-form textarea{resize:vertical;min-height:68px}
 .audit-form .btn-primary{border:none;cursor:pointer;margin-top:4px;width:100%;text-align:center}
@@ -61,7 +62,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .af-opt{color:var(--mist);font-weight:400;text-transform:none;letter-spacing:0}
 .afc-next{list-style:none;counter-reset:n;padding:16px 0 0;margin:16px 0 0;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:9px}
 .afc-next li{position:relative;padding-left:28px;font-size:12.5px;color:var(--mist2);line-height:1.45;counter-increment:n}
-.afc-next li::before{content:counter(n);position:absolute;left:0;top:-1px;width:19px;height:19px;border-radius:50%;background:var(--signal);color:var(--ink);font-family:var(--f-mono);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.afc-next li::before{content:counter(n);position:absolute;left:0;top:-1px;width:19px;height:19px;border-radius:50%;background:var(--signal);color:var(--on-signal);font-family:var(--f-mono);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
 /* trust strip */
 .audit-trust{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--border)}
 .ats-item{padding:18px 24px;border-right:1px solid var(--border);display:flex;gap:10px;align-items:flex-start}

@@ -1,3 +1,45 @@
+/* ── THEME SWITCH ─────────────────────────────────────────
+   Light is the default; dark is the original design. The <head> sets
+   data-theme before first paint; this adds the switch to the header and
+   the phone menu and remembers the choice in localStorage 'ca-theme'. */
+(function () {
+  var root = document.documentElement;
+  if (!root.hasAttribute('data-theme')) root.setAttribute('data-theme', 'light');
+  function current() { return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light'; }
+  function paint(btn) {
+    var next = current() === 'dark' ? 'light' : 'dark';
+    btn.setAttribute('aria-label', 'Switch to ' + next + ' mode');
+    btn.setAttribute('title', 'Switch to ' + next + ' mode');
+    var l = btn.querySelector('.tt-label');
+    if (l) l.textContent = next === 'dark' ? 'Dark' : 'Light';
+  }
+  function make(cls) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'theme-toggle ' + cls;
+    b.innerHTML = '<span class="tt-icon" aria-hidden="true"></span><span class="tt-label"></span>';
+    b.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('ca-theme', next); } catch (e) {}
+      document.querySelectorAll('.theme-toggle').forEach(paint);
+    });
+    paint(b);
+    return b;
+  }
+  var links = document.querySelector('nav[aria-label="Main navigation"] .nav-links');
+  if (links) {
+    var cta = links.querySelector('.nav-cta-yellow');
+    var b1 = make('tt-nav');
+    if (cta) links.insertBefore(b1, cta); else links.appendChild(b1);
+  }
+  var mm = document.getElementById('mobileMenu');
+  if (mm) {
+    var b2 = make('tt-mobile');
+    mm.insertBefore(b2, mm.firstChild);
+  }
+})();
+
 /* ── NAV SCROLL BLUR ─────────────────────────────────────── */
 const nav = document.querySelector('nav');
 if (nav) {
@@ -671,7 +713,7 @@ const FUNNEL = {
     const st = document.createElement('style');
     st.id = 'rsb-css';
     st.textContent =
-      '.rs-sprints-banner{border:1px solid rgba(200,241,53,.28);border-left:3px solid var(--signal);background:linear-gradient(180deg,rgba(200,241,53,.05),rgba(200,241,53,0));border-radius:6px;padding:22px 26px;margin:8px 0 36px}' +
+      '.rs-sprints-banner{border:1px solid rgba(var(--signal-rgb),.28);border-left:3px solid var(--signal);background:linear-gradient(180deg,rgba(var(--signal-rgb),.05),rgba(var(--signal-rgb),0));border-radius:6px;padding:22px 26px;margin:8px 0 36px}' +
       '.rsb-head{display:flex;align-items:center;gap:20px;flex-wrap:wrap}' +
       '.rsb-score{display:flex;align-items:baseline;font-family:var(--f-display);line-height:1}' +
       '.rsb-num{font-size:42px;font-weight:800;color:var(--signal)}' +
@@ -684,10 +726,10 @@ const FUNNEL = {
       '.rsb-body{margin-top:18px;padding-top:18px;border-top:1px solid var(--border)}' +
       '.rsb-constraint{font-size:15px;color:var(--mist2);line-height:1.6;margin:0 0 10px}' +
       '.rsb-constraint strong{color:var(--bone)}' +
-      '.rsb-focus-label{display:inline-block;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--signal);margin-right:10px;border:1px solid rgba(200,241,53,.3);border-radius:999px;padding:3px 9px;vertical-align:middle}' +
+      '.rsb-focus-label{display:inline-block;font-family:var(--f-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--signal);margin-right:10px;border:1px solid rgba(var(--signal-rgb),.3);border-radius:999px;padding:3px 9px;vertical-align:middle}' +
       '.rsb-insert{font-size:14px;color:var(--mist);line-height:1.6;margin:0}' +
       '.rsb-score-pending .rsb-num{color:var(--mist)}' +
-      '.rsb-cta-btn{display:inline-block;background:var(--signal);color:var(--ink);font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.04em;padding:11px 18px;border-radius:4px;text-decoration:none;white-space:nowrap;transition:opacity .15s}' +
+      '.rsb-cta-btn{display:inline-block;background:var(--signal);color:var(--on-signal);font-family:var(--f-mono);font-size:12px;font-weight:600;letter-spacing:.04em;padding:11px 18px;border-radius:4px;text-decoration:none;white-space:nowrap;transition:opacity .15s}' +
       '.rsb-cta-btn:hover{opacity:.85}' +
       '.rsb-rec{font-size:14px;color:var(--mist2);margin:10px 0 0}' +
       '.rsb-rec-link{color:var(--signal);text-decoration:none;font-weight:600}' +
