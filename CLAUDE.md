@@ -50,5 +50,11 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
   Clarity; `/CLAUDE.md` 404. Not changed: `/results/` still shows "TAI-logged" in its page meta, and the audit is not called
   paid on its own page, so the "Book your Audit" labels stay.
 
+- 2026-12-15: **home hero says who the site is for** (advisory board: give each automation-family site one audience so the
+  four don't compete for the same searches). Commit `8e1806b`, deploy `6b20b9ea388dbe29296ea9dc`. `index.html` hero-sub now opens
+  "Built for in-house paid media teams who manage Google Ads and other ad accounts day to day." and the meta description leads
+  with the same audience. Title, og/twitter descriptions and URLs unchanged. The sister sites: automatesales.co (B2B sales teams
+  and sales ops), automatedemand.co (B2B demand generation leaders), auditdemand.com (not changed; served from another account).
+
 ## Files that are not the public site
 `_build/` (generators and content sources), `_to_delete/` and this `CLAUDE.md` are blocked with 404 rules in `_redirects`.
