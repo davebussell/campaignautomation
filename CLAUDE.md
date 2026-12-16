@@ -55,6 +55,11 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
   "Built for in-house paid media teams who manage Google Ads and other ad accounts day to day." and the meta description leads
   with the same audience. Title, og/twitter descriptions and URLs unchanged. The sister sites: automatesales.co (B2B sales teams
   and sales ops), automatedemand.co (B2B demand generation leaders), auditdemand.com (not changed; served from another account).
+- 2026-12-16: **/llms.txt tidied to the 2026-12-15 llms.txt checklist** (morning run work order, standing OK, separate checker
+  PASS). Commit `04af634`, deploy `6b2289c788cc6fb14bf9b0ad`. All 20 own-domain links take the trailing slash (they answered 301),
+  no em dashes, a description on every link, "All 123 guides" and "eight questions" as the pages say. llms.txt is kept by hand
+  at the repo root. Checked live: /llms.txt 200 text/plain, byte-identical to the commit. Still open (its own order): every
+  page's canonical and 182 of 190 sitemap URLs use the address without the slash, which 301s to the slash version.
 
 ## Files that are not the public site
 `_build/` (generators and content sources), `_to_delete/` and this `CLAUDE.md` are blocked with 404 rules in `_redirects`.
