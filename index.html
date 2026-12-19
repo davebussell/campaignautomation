@@ -2,6 +2,14 @@
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8">
+<script>
+// Netlify's default email links can land at the site root. Route those fragments before analytics.
+if (/^#(?:confirmation_token|recovery_token|email_change_token)=/.test(location.hash)) {
+  const workflowLink = '/workflows/inbound/' + location.hash;
+  history.replaceState(null, '', location.pathname);
+  location.replace(workflowLink);
+}
+</script>
 <!-- Google consent mode v2 default (denied until the visitor chooses) -->
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);</script>
 <!-- Google Tag Manager -->

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<script>
+// Keep confirmation and recovery fragments out of page views and browser history.
+(() => {
+  const fragment = /^#(?:confirmation_token|recovery_token|email_change_token)=/.test(location.hash)
+    ? location.hash : '';
+  if (fragment) history.replaceState(null, '', location.pathname);
+  document.addEventListener('DOMContentLoaded', async () => {
+    try {
+      const {start} = await import('/js/inbound.bundle.js');
+      await start(fragment);
+    } catch {
+      document.querySelector('#account [role=status]').textContent =
+        'Could not start the planner. Reload or use the public template above.';
+    }
+  }, {once:true});
+})();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inbound enquiry routing and follow-up template | Campaign Automation</title>
+<meta name="description" content="Turn an enquiry source, owner and response target into a follow-up plan. View a free public template and save one workflow with a verified account.">
+<link rel="canonical" href="https://campaignautomation.co/workflows/inbound/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Inbound enquiry routing and follow-up template">
+<meta property="og:description" content="Choose an owner and reply deadline, then build a follow-up plan for unanswered enquiries.">
+<meta property="og:url" content="https://campaignautomation.co/workflows/inbound/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);</script>
+<script>(function(){var t='light';try{t=localStorage.getItem('ca-theme')==='dark'?'dark':'light'}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
+<link rel="stylesheet" href="/css/style.css">
+<script defer src="/js/consent.js"></script>
+<style>
+  [hidden]{display:none!important}
+  main,footer{width:min(100% - 2.25rem,52rem);margin:auto}
+  main{padding:1.4rem 0}
+  a{color:var(--signal);text-underline-offset:3px}
+  .crumbs, .actions{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+  .crumbs{font-size:.95rem;justify-content:space-between;padding-bottom:1rem;border-bottom:1px solid var(--border)}
+  .crumbs a:first-child{color:var(--bone);font-weight:700;text-decoration:none}
+  .kicker{font:600 .8rem var(--f-mono);text-transform:uppercase;letter-spacing:.08em;color:var(--signal);margin-top:2.2rem}
+  h1{font:750 clamp(2rem,5.4vw,3.2rem)/1.06 var(--f-display);letter-spacing:-.04em;max-width:21ch;margin:.7rem 0}
+  h2{font:700 clamp(1.35rem,3vw,1.65rem)/1.2 var(--f-display);letter-spacing:-.025em;margin-bottom:.65rem}
+  p{max-width:70ch;color:var(--mist2)}
+  section{padding:1.4rem 0;margin-top:1rem}
+  #builder{background:var(--slate);border:1px solid var(--border);border-radius:12px;padding:clamp(1rem,3vw,1.65rem);margin-top:0}
+  ol{padding-left:1.5rem}
+  li{padding-left:.3rem;margin:.5rem 0}
+  li::marker{color:var(--signal);font-weight:700}
+  ol:not(:empty)+.actions{margin-top:1rem}
+  .fields{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));margin:1rem 0}
+  label{display:block;font-size:.92rem;font-weight:600}
+  input,select,main button{font:inherit;font-size:1rem;min-height:46px;max-width:100%;border-radius:.4rem;padding:.5rem .75rem}
+  input,select{display:block;margin-top:.25rem;width:100%;color:var(--bone);background:var(--canvas);border:1px solid var(--mist)}
+  main button{background:var(--signal);color:var(--on-signal);font-weight:600;border:0;cursor:pointer}
+  button:disabled{opacity:.55;cursor:wait}
+  button.secondary,[data-mode]{background:none;color:var(--signal);padding:.4rem 0;text-decoration:underline;text-underline-offset:3px}
+  #delete{color:var(--risk)}
+  #result:not(:empty){border-top:1px solid var(--border);padding-top:.9rem;margin-top:1.2rem}
+  [role=status]:not(:empty){margin:.85rem 0;color:var(--bone);font-size:.95rem}
+  .fine,footer{color:var(--mist2);font-size:.87rem}
+  .fine{margin-top:1.5rem;max-width:none}
+  footer.footer-copy{margin:auto;padding:1rem 0 4rem;border-top:1px solid var(--border)}
+</style>
+</head>
+<body>
+<main>
+  <div class="crumbs"><a href="/">Campaign Automation</a><a href="/automations/">All automation guides</a></div>
+  <p class="kicker">Free workflow template</p>
+  <h1>Route new enquiries and follow up on time</h1>
+  <p>Choose who takes each enquiry, how quickly they should reply and when a backup steps in. This planner sends no messages and needs no customer information.</p>
+  <section aria-labelledby="template">
+    <h2 id="template">How the workflow works</h2>
+    <ol>
+      <li>Check whether the enquiry already has a record.</li>
+      <li>Assign an owner and a deadline during staffed hours.</li>
+      <li>Alert a backup if the deadline passes without a response.</li>
+      <li>Review unanswered enquiries the next business day before following up.</li>
+    </ol>
+  </section>
+  <section id="builder" aria-labelledby="planner" data-clarity-mask="true">
+    <h2 id="planner">Build your plan</h2>
+    <noscript>Enable JavaScript to personalize this template or save a workflow.</noscript>
+    <form id="plan" hidden>
+      <div class="fields">
+        <label>Enquiry source<select name="channel"></select></label>
+        <label>Default owner<select name="owner"></select></label>
+        <label>Reply within (minutes)<select name="minutes"></select></label>
+      </div>
+      <button type="submit">Show workflow</button>
+    </form>
+    <ol id="result" aria-live="polite" data-clarity-mask="true"></ol>
+    <div class="actions">
+      <button id="save" hidden>Save workflow</button>
+      <button id="reopen" class="secondary" hidden>Reopen saved workflow</button>
+      <button id="delete" class="secondary" hidden>Delete saved workflow</button>
+    </div>
+    <p role="status" id="save-status"></p>
+  </section>
+  <section id="account" aria-labelledby="account-title" data-clarity-mask="true">
+    <h2 id="account-title">Save one workflow for free</h2>
+    <p>Verify your email to save the source, owner, response target and save date privately. You can update or delete your plan. Creating an account does not sign you up for marketing.</p>
+    <p role="status"></p>
+    <div data-account-modes class="actions" hidden>
+      <button type="button" data-mode="login">Sign in</button>
+      <button type="button" data-mode="signup">Create account</button>
+      <button type="button" data-mode="recover">Reset password</button>
+    </div>
+    <form method="post" hidden>
+      <div class="fields">
+        <label>Email<input name="email" type="email" autocomplete="email"></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password"></label>
+      </div>
+      <button type="submit">Sign in</button>
+    </form>
+    <button type="button" data-logout hidden>Sign out</button>
+    <p class="fine" id="protected-use"><strong>Permitted use:</strong> A free account lets you create and save an inbound enquiry workflow for your own operations. It does not authorize any other use. Do not use scripts, bots, AI assistants or other automated tools to access the protected tool without permission. Do not scrape or bulk extract, reproduce, resell, or use protected material to train AI models without permission. Nothing here limits your rights under applicable law, your rights in your own material, or anyone else’s rights.</p>
+  </section>
+</main>
+<footer class="footer-copy"><a href="/automations/">Browse the automation library</a></footer>
+
+</body>
+</html>
