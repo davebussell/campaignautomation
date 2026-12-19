@@ -1,6 +1,12 @@
 https://www.campaignautomation.co/*  https://campaignautomation.co/:splat  301!
 
 # Build sources are part of the repo but not the public site
+/node_modules/* /404.html 404!
+/netlify/* /404.html 404!
+/package.json /404.html 404!
+/package-lock.json /404.html 404!
+/workflow.test.mjs /404.html 404!
+/WORKFLOW-RELEASE.md /404.html 404!
 /_build/*    /404.html    404!
 /_to_delete/*    /404.html    404!
 /CLAUDE.md    /404.html    404!

@@ -1,0 +1,3 @@
+# Inbound workflow staging gate
+
+Do not merge until an isolated Netlify preview has Identity enabled, email autoconfirm off, and the proper callback origin. Use only an approved test address. Verify successful confirmation, recovery, expired/anonymous access, reload in a fresh signed-in session, logout, and isolation between two approved accounts. Confirm the template, guides, canonicals, sitemap and robots remain public. No customer data, external sending, or billing. The only stored workflow fields are source, routing role, and response target. Production must not be used for tests.

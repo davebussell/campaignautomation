@@ -1,0 +1,14 @@
+{
+  "name": "campaign-automation",
+  "private": true,
+  "scripts": {
+    "build:workflow": "esbuild js/inbound.mjs --bundle --format=esm --outfile=js/inbound.bundle.js"
+  },
+  "dependencies": {
+    "@netlify/identity": "2.0.1",
+    "@netlify/blobs": "11.1.15"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

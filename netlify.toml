@@ -3,7 +3,7 @@
 
 [build]
   publish = "."
-  command = ""
+  command = "npm run build:workflow"
 
 [[headers]]
   for = "/*"
@@ -21,3 +21,6 @@
   for = "/js/*"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+[functions]
+  node_bundler = "esbuild"
