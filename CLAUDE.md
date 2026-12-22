@@ -60,6 +60,8 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
   no em dashes, a description on every link, "All 123 guides" and "eight questions" as the pages say. llms.txt is kept by hand
   at the repo root. Checked live: /llms.txt 200 text/plain, byte-identical to the commit. Still open (its own order): every
   page's canonical and 182 of 190 sitemap URLs use the address without the slash, which 301s to the slash version.
+- 2026-12-22: **canonicals, og:url, hreflang and the sitemap use the trailing-slash addresses** (Dave's yes in chat 2026-12-22, separate checker; checked live at 375 and 1280). Commit `5d9d27e`. All 190 sitemap
+  URLs answer 200 with no redirect. The six `_build/` generators write the same addresses.
 
 ## Files that are not the public site
 `_build/` (generators and content sources), `_to_delete/` and this `CLAUDE.md` are blocked with 404 rules in `_redirects`.
