@@ -179,7 +179,7 @@ const FOOTER = `<footer class="site-footer" role="contentinfo" aria-label="Site 
 </footer>`;
 
 function pageHtml(a) {
-  const url = `https://campaignautomation.co/resources/${a.slug}`;
+  const url = `https://campaignautomation.co/resources/${a.slug}/`;
   const fullTitle = `${a.title} | Campaign Automation AI`;
   const ld = {
     "@context": "https://schema.org",
@@ -308,7 +308,7 @@ let sm = fs.readFileSync(smPath, 'utf8');
 let entries = '';
 for (const a of articles) {
   if (!a || !a.slug) continue;
-  const loc = `https://campaignautomation.co/resources/${a.slug}`;
+  const loc = `https://campaignautomation.co/resources/${a.slug}/`;
   if (sm.includes(`<loc>${loc}</loc>`)) continue; // idempotent
   entries += `  <url>
     <loc>${loc}</loc>

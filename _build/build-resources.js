@@ -180,7 +180,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Marketing Automation Articles &amp; Guides | Campaign Automation AI</title>
 <meta name="description" content="Browse ${entries.length} articles on AI marketing automation — strategy, buyer guides, vendor AI features, and competitor comparisons. Start with a recommended pick or filter the library.">
-<link rel="canonical" href="https://campaignautomation.co/resources/articles">
+<link rel="canonical" href="https://campaignautomation.co/resources/articles/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -332,7 +332,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Resources — Tools, Articles, Templates &amp; Glossary | Campaign Automation AI</title>
 <meta name="description" content="Everything you need to build governed AI marketing automation: the free Readiness Score, ${entries.length}+ articles, templates and prompt packs, a glossary, and a pricing guide.">
-<link rel="canonical" href="https://campaignautomation.co/resources">
+<link rel="canonical" href="https://campaignautomation.co/resources/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -470,8 +470,8 @@ console.log('Wrote /resources/index.html (landing)');
 // ---- 6) Sitemap: ensure /resources/articles is present ----
 const smPath = path.join(ROOT,'sitemap.xml');
 let sm = fs.readFileSync(smPath,'utf8');
-if(!sm.includes('<loc>https://campaignautomation.co/resources/articles</loc>')){
-  const entry = `  <url>\n    <loc>https://campaignautomation.co/resources/articles</loc>\n    <lastmod>2026-06-27</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+if(!sm.includes('<loc>https://campaignautomation.co/resources/articles/</loc>')){
+  const entry = `  <url>\n    <loc>https://campaignautomation.co/resources/articles/</loc>\n    <lastmod>2026-06-27</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
   sm = sm.replace('</urlset>', entry+'</urlset>');
   fs.writeFileSync(smPath, sm, 'utf8');
   console.log('Sitemap: added /resources/articles');

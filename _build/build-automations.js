@@ -191,9 +191,9 @@ function head(o) {
 ${GTMHEAD}
 <title>${o.title}</title>
 <meta name="description" content="${escAttr(o.desc)}">
-<link rel="canonical" href="https://campaignautomation.co${o.path}">
+<link rel="canonical" href="https://campaignautomation.co${o.path}/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://campaignautomation.co${o.path}">
+<meta property="og:url" content="https://campaignautomation.co${o.path}/">
 <meta property="og:title" content="${escAttr(o.ogTitle||o.title.replace(/ | Campaign Automation AI| | CA.AI/g,""))}">
 <meta property="og:description" content="${escAttr(o.desc)}">
 <meta property="og:image" content="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;q=70&amp;auto=format">
@@ -203,7 +203,7 @@ ${GTMHEAD}
 <meta name="twitter:image" content="https://images.unsplash.com/photo-1558365849-6ebd8b0454b2?w=1200&amp;h=630&amp;fit=crop&amp;crop=entropy&amp;q=70&amp;auto=format">
 <meta name="twitter:title" content="${escAttr(o.ogTitle||o.title.replace(/ | Campaign Automation AI| | CA.AI/g,""))}">
 <meta name="twitter:description" content="${escAttr(o.desc)}">
-<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co${o.path}">
+<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co${o.path}/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -519,7 +519,7 @@ ${secs}
   let added = 0;
   const urls = ['/automations', '/automations/setup'].concat(GUIDES.map(g => '/automations/' + g.slug));
   for (const u of urls) {
-    const loc = 'https://campaignautomation.co' + u;
+    const loc = 'https://campaignautomation.co' + u + '/';
     if (!sm.includes('<loc>' + loc + '</loc>')) { sm = sm.replace('</urlset>', '  <url>\n    <loc>' + loc + '</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>\n</urlset>'); added++; }
   }
   fs.writeFileSync(smPath, sm, 'utf8');

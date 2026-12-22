@@ -442,7 +442,7 @@ const page = `<!DOCTYPE html>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Automation &amp; AI Glossary — ${DATA.length} Terms Defined | Campaign Automation AI</title>
 <meta name="description" content="The terms an operator actually needs: ${DATA.length} definitions across bounded autonomy, agents, the GTM stack, paid media, attribution, deliverability, AI search, and governance. Filter and search.">
-<link rel="canonical" href="https://campaignautomation.co/resources/glossary">
+<link rel="canonical" href="https://campaignautomation.co/resources/glossary/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">

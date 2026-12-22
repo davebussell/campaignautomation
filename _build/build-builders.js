@@ -183,8 +183,8 @@ function head(o) {
 ${GTMHEAD}
 <title>${o.title}</title>
 <meta name="description" content="${escAttr(o.desc)}">
-<link rel="canonical" href="https://campaignautomation.co${o.canonical}">
-<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co${o.canonical}">
+<link rel="canonical" href="https://campaignautomation.co${o.canonical}/">
+<link rel="alternate" hreflang="en-CA" href="https://campaignautomation.co${o.canonical}/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
