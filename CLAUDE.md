@@ -63,5 +63,13 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
 - 2026-12-22: **canonicals, og:url, hreflang and the sitemap use the trailing-slash addresses** (Dave's yes in chat 2026-12-22, separate checker; checked live at 375 and 1280). Commit `5d9d27e`. All 190 sitemap
   URLs answer 200 with no redirect. The six `_build/` generators write the same addresses.
 
+- 2026-12-23: **one ending per form, true promises** (Dave's ask of 2026-12-23; reread as an outsider, no separate checker available). Commits `6742d1c`
+  and `198557c`, deploy `6b2c116d0938e514e70275dd`. No email is sent automatically by this site, so no page may promise one. `templates` is now
+  a "new packs" list (the seven files download from their own pages); `proposal-request` no longer promises a confirmation email or a
+  2-hour reply (the three-proposals guarantee is unchanged); `tool-report` asks for a personal reply; `readiness-intake` has its own button
+  label and ending per service (`INTAKE_BY_SERVICE` in the page); "Request portal access" goes to `/tools/readiness-score/?ref=portal`.
+  Every one of these forms now shows its ending only after the post was accepted. `_build/build-templates.js` and `build-builders.js` carry the
+  same text, but running them still drops the social tags the pages have: edit both by hand until that is fixed.
+
 ## Files that are not the public site
 `_build/` (generators and content sources), `_to_delete/` and this `CLAUDE.md` are blocked with 404 rules in `_redirects`.
