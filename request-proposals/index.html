@@ -254,7 +254,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="pr-guarantee-item">
           <span class="gi-num">02</span>
-          <div><strong>All proposals within 5 business days</strong><span>We confirm receipt within 2 business hours. You'll receive proposals as they come in — you don't have to wait for all three before evaluating.</span></div>
+          <div><strong>All proposals within 5 business days</strong><span>A person confirms your request by email. You'll receive proposals as they come in — you don't have to wait for all three before evaluating.</span></div>
         </div>
         <div class="pr-guarantee-item">
           <span class="gi-num">03</span>
@@ -273,7 +273,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <p id="pr-error" role="alert" aria-live="polite" hidden style="font-family:var(--f-mono);font-size:12.5px;color:var(--warn);margin:0 0 14px"></p>
     <button class="pr-submit-btn" id="pr-submit" onclick="submitProposal()">Submit Proposal Request →</button>
-    <p class="pr-submit-note">We confirm receipt within 2 business hours · Minimum 3 proposals within 5 business days</p>
+    <p class="pr-submit-note">A person confirms by email · Minimum 3 proposals within 5 business days</p>
 
     <!-- Static registration form so Netlify captures proposal-request submissions (posted via JS) -->
     <form name="proposal-request" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
@@ -290,12 +290,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="pr-confirm" id="pr-confirm">
     <div class="pc-icon">✦</div>
     <h2>Your request is in.</h2>
-    <p>We'll confirm receipt within 2 business hours and begin matching your project with specialists immediately.</p>
-    <p style="font-size:14px;color:var(--mist)">Check your inbox — confirmation goes to the email you provided.</p>
+    <p id="pr-confirm-what">You asked for proposals. A person reads the request and replies to the email address you gave.</p>
+    <p style="font-size:14px;color:var(--mist)">No automatic confirmation is sent, so this page is your receipt.</p>
     <div class="pc-timeline">
       <div class="pc-step"><span class="pcs-num">Now</span><div><strong>Request submitted</strong><span>Your project details and sprint selection are with our team.</span></div></div>
-      <div class="pc-step"><span class="pcs-num">2h</span><div><strong>Confirmation sent</strong><span>We'll email confirmation and a summary of your request.</span></div></div>
-      <div class="pc-step"><span class="pcs-num">24h</span><div><strong>Matching begins</strong><span>We assign your request to internal specialists first. Third-party network is activated if needed to guarantee your three proposals.</span></div></div>
+      <div class="pc-step"><span class="pcs-num">Next</span><div><strong>A person replies</strong><span>We read your request and email you to confirm the details, with any questions.</span></div></div>
+      <div class="pc-step"><span class="pcs-num">Then</span><div><strong>Matching begins</strong><span>We assign your request to internal specialists first. Third-party network is activated if needed to guarantee your three proposals.</span></div></div>
       <div class="pc-step"><span class="pcs-num">5d</span><div><strong>Proposals delivered</strong><span>Minimum three competing proposals in your inbox. You evaluate, ask questions, and choose — on your timeline.</span></div></div>
     </div>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px">
@@ -539,6 +539,8 @@ function submitProposal() {
     } catch(e) {}
     // Mark proposal submitted in funnel tracker
     if (typeof FUNNEL !== 'undefined') FUNNEL.setFlag('proposalSubmitted', true);
+    document.getElementById('pr-confirm-what').textContent = 'You asked for proposals on ' + payload.sprints.map(s => s.name).join(', ')
+      + '. A person reads the request and replies to ' + email + '.';
     document.getElementById('pr-form-wrapper').style.display = 'none';
     document.getElementById('pr-confirm').style.display = 'block';
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -556,7 +558,7 @@ function submitProposal() {
     score: payload.score == null ? '' : String(payload.score)
   }).toString();
   fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body })
-    .then(showConfirm)
+    .then(function (r) { if (!r.ok) throw new Error('status ' + r.status); showConfirm(); })
     .catch(function () {
       // Delivery fallback: open a pre-filled email so the request is never lost.
       btn.disabled = false;

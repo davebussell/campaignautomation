@@ -531,7 +531,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       .then(function(r){ if(!r.ok) throw new Error('status '+r.status);
         form.querySelectorAll('input,select,textarea,button').forEach(function(el){ el.disabled = true; });
         msg.style.display='block'; msg.style.color='var(--signal)';
-        msg.textContent='✓ Request received. We’ll be in touch within 2 business days to kick off your Audit.';
+        msg.innerHTML='✓ Audit request received. We’ll email you within 2 business days to scope it and ask for read-only access. Until then: <a href="/trust/data-practices" style="color:var(--signal)">how we handle your data</a>.';
       })
       .catch(function(){
         msg.style.display='block'; msg.style.color='var(--mist2)';

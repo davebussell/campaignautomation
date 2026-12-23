@@ -274,11 +274,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </div>
       <div class="tool-panel" style="margin-top:32px" id="wf-mail">
-        <h3>Want this analysis in your inbox?</h3>
-        <p style="font-size:13px;color:var(--mist2);line-height:1.6;margin:0 0 10px">Optional — the tool stays free and in-browser either way. Leave a work email and we&rsquo;ll reply personally with this summary and the three builds that usually fix it.</p>
+        <h3>Want a person to look at this?</h3>
+        <p style="font-size:13px;color:var(--mist2);line-height:1.6;margin:0 0 10px">Optional — the tool stays free and in-browser either way. Leave a work email and we&rsquo;ll reply personally with this summary and the three builds that usually fix it. We get the totals above, not your search terms.</p>
         <div class="tool-row">
           <input class="tool-in" type="email" id="wf-email" placeholder="you@company.com" autocomplete="email" aria-label="Work email">
-          <button type="button" class="tool-ghostbtn" id="wf-send">Email me the report</button>
+          <button type="button" class="tool-ghostbtn" id="wf-send">Ask for a personal reply</button>
         </div>
         <p class="tool-note" id="wf-mail-note" hidden></p>
       </div>
@@ -450,10 +450,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     var note=document.getElementById('wf-mail-note');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){note.hidden=false;note.textContent='Enter a work email first.';return;}
     var summary='waste='+$('wf-waste').textContent+' | share='+$('wf-pct').textContent+' | zero-conv terms='+$('wf-terms').textContent;
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({'form-name':'tool-report',email:em,tool:'ppc-waste-finder',summary:summary}).toString()}).catch(function(){});
-    dl('tool_email_capture');
-    note.hidden=false;note.innerHTML='<span class="ok">&#10003;</span> Got it — a human replies, not a drip machine.';
-    mailBtn.disabled=true;
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({'form-name':'tool-report',email:em,tool:'ppc-waste-finder',summary:summary}).toString()}).then(function(r){
+      if(!r.ok)throw new Error('status '+r.status);
+      dl('tool_email_capture');
+      note.innerHTML='<span class="ok">&#10003;</span> Your waste summary is with us. A person reads it and replies by email with the builds that usually fix it. Your negative keyword list is ready now: use Copy or Download above, or read <a href="/automations/ppc-intelligence" style="color:var(--signal)">how to automate this check every week</a>.';
+    }).catch(function(){
+      mailBtn.disabled=false;
+      note.innerHTML='That didn&rsquo;t send. Try again, or email <a href="mailto:hello@campaignautomation.co?subject=PPC%20waste%20summary" style="color:var(--signal)">hello@campaignautomation.co</a>.';
+    });
+    mailBtn.disabled=true;note.hidden=false;note.textContent='Sending…';
   });
 })();
 </script>

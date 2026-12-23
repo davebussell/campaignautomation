@@ -334,21 +334,21 @@ ${catSections}
     <div class="grid-2" style="align-items:center;gap:64px">
       <div>
         <div class="signal-badge" style="margin-bottom:20px"><span class="dot" aria-hidden="true"></span>Optional</div>
-        <h2 class="display" style="margin-bottom:10px">Want them as files?</h2>
-        <p class="lead" style="margin-bottom:24px">Everything above is free to copy right off the page. If you&rsquo;d rather have the full pack as ready-to-use files in your inbox — plus updates when new packs ship — leave an email.</p>
+        <h2 class="display" style="margin-bottom:10px">Want to hear when we add more?</h2>
+        <p class="lead" style="margin-bottom:24px">All seven templates are yours now: open any one, fill it in and download the file, no email needed. Leave an address only if you want an email when a new pack is added.</p>
         <form name="templates" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="templates-form" style="display:flex;gap:12px;flex-wrap:wrap;max-width:480px">
           <input type="hidden" name="form-name" value="templates">
           <p hidden><label>Don't fill this out if you're human: <input name="bot-field"></label></p>
           <label for="email-capture" class="visually-hidden">Email address</label>
           <input id="email-capture" type="email" name="email" placeholder="you@company.com" required autocomplete="email" style="flex:1;min-width:220px;padding:12px 16px;border:1px solid #333;background:var(--slate2);color:var(--bone);font-family:var(--f-body);font-size:15px;border-radius:4px">
-          <button type="submit" class="btn-primary">Send me the pack &rarr;</button>
+          <button type="submit" class="btn-primary">Tell me about new packs &rarr;</button>
         </form>
         <p id="templates-form-msg" role="status" aria-live="polite" style="margin-top:14px;font-size:14px;display:none"></p>
       </div>
       <div class="reveal">
         <div style="border:1px solid var(--border);padding:32px">
-          <div style="font-family:var(--f-mono);font-size:11px;color:var(--mist);text-transform:uppercase;letter-spacing:.08em;margin-bottom:20px">In the pack</div>
-          ${ITEMS.map((i, k) => '<div class="kw-row" style="padding:11px 0' + (k === ITEMS.length - 1 ? ';border-bottom:none' : '') + '"><div class="kw-term">' + esc(i.name) + '</div><div class="kw-vol">&#10022;</div></div>').join('')}
+          <div style="font-family:var(--f-mono);font-size:11px;color:var(--mist);text-transform:uppercase;letter-spacing:.08em;margin-bottom:20px">Download now</div>
+          ${ITEMS.map((i, k) => '<div class="kw-row" style="padding:11px 0' + (k === ITEMS.length - 1 ? ';border-bottom:none' : '') + '"><div class="kw-term"><a href="/resources/templates/' + i.slug + '" style="color:inherit">' + esc(i.name) + '</a></div><div class="kw-vol">&#10022;</div></div>').join('')}
         </div>
       </div>
     </div>
@@ -372,12 +372,12 @@ ${catSections}
         form.style.display='none';
         msg.style.display='block';
         msg.style.color='var(--signal)';
-        msg.textContent='\\u2713 Check your inbox \\u2014 the template pack is on its way. If it doesn\\u2019t arrive in a few minutes, email hello@campaignautomation.co.';
+        msg.innerHTML='\\u2713 You\\u2019re on the list. We\\u2019ll email you when a new template or prompt pack is added. The seven above are ready to download now. A good first one: <a href="/resources/templates/campaign-agents-md" style="color:var(--signal)">Campaign AGENTS.md</a>.';
       })
       .catch(function(){
         msg.style.display='block';
         msg.style.color='var(--warn)';
-        msg.textContent='Something went wrong \\u2014 email hello@campaignautomation.co and we\\u2019ll send the pack directly.';
+        msg.textContent='Something went wrong \\u2014 that didn\\u2019t send. Try again, or email hello@campaignautomation.co and ask to hear about new packs.';
       });
   });
 })();
