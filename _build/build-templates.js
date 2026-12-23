@@ -377,7 +377,7 @@ ${catSections}
       .catch(function(){
         msg.style.display='block';
         msg.style.color='var(--warn)';
-        msg.textContent='Something went wrong \\u2014 that didn\\u2019t send. Try again, or email hello@campaignautomation.co and ask to hear about new packs.';
+        msg.textContent='That didn\\u2019t send. Try again, or email hello@campaignautomation.co and ask to hear about new packs.';
       });
   });
 })();
