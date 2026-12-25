@@ -55,6 +55,7 @@ registry of every site live in `davebussell/portfolio-hq`: read its CLAUDE.md to
   "Built for in-house paid media teams who manage Google Ads and other ad accounts day to day." and the meta description leads
   with the same audience. Title, og/twitter descriptions and URLs unchanged. The sister sites: automatesales.co (B2B sales teams
   and sales ops), automatedemand.co (B2B demand generation leaders), auditdemand.com (not changed; served from another account).
+- 2026-12-25: **footer's Automate Sales link points to automatesales.co** (the .ai domain has lapsed; page not found fixes, Dave by voice 2026-12-25, separate checker). Commit `a95b9d6`, deploy `6b2eb6cc8bec79ff78709db4`. Checked live.
 - 2026-12-16: **/llms.txt tidied to the 2026-12-15 llms.txt checklist** (morning run work order, standing OK, separate checker
   PASS). Commit `04af634`, deploy `6b2289c788cc6fb14bf9b0ad`. All 20 own-domain links take the trailing slash (they answered 301),
   no em dashes, a description on every link, "All 123 guides" and "eight questions" as the pages say. llms.txt is kept by hand
